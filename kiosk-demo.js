@@ -392,21 +392,5 @@
     if (current === 'idle' && !document.hidden) updateClock();
   }, 10000);
 
-  const stage = demo.querySelector('[data-kiosk-demo-stage]');
-  const scaleNote = demo.querySelector('[data-kiosk-scale-note]');
-  let appliedScale;
-
-  function fitStage() {
-    const minimumWidth = parseFloat(getComputedStyle(stage).minInlineSize);
-    const scale = Math.min(1, demo.getBoundingClientRect().width / minimumWidth);
-    if (!Number.isFinite(scale) || scale <= 0 || scale === appliedScale) return;
-
-    stage.style.setProperty('--kiosk-scale', scale);
-    scaleNote.hidden = scale === 1;
-    appliedScale = scale;
-  }
-
-  demo.hidden = false;
-  fitStage();
-  new ResizeObserver(() => requestAnimationFrame(fitStage)).observe(demo);
+  demo.querySelector('[data-kiosk-demo-stage]').hidden = false;
 })();

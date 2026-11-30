@@ -32,9 +32,6 @@
   const resultsTitle = find("results-title");
   const phases = [...workbench.querySelectorAll("[data-vv-phase]")];
   const windowSections = workbench.querySelectorAll("[data-vv-window]");
-  const preview = find("preview");
-  const frame = preview.querySelector(".vv-workbench");
-  const mobileNote = find("mobile-note");
   const overlay = find("overlay");
   const overlayView = find("overlay-view");
   const dialog = find("dialog");
@@ -583,15 +580,5 @@
   });
 
   resetWorkshop();
-  workbench.hidden = false;
-
-  function scalePreview() {
-    const minWidth = parseFloat(getComputedStyle(frame).minInlineSize);
-    const scale = Math.min(1, preview.getBoundingClientRect().width / minWidth);
-    frame.style.setProperty("--vv-scale", scale);
-    mobileNote.hidden = scale === 1;
-  }
-
-  scalePreview();
-  new ResizeObserver(scalePreview).observe(preview);
+  find("preview").hidden = false;
 })();

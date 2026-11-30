@@ -30,7 +30,6 @@
 }
 
 .aw-intro p { max-width: 68ch; }
-.aw-mobile-note { margin-block-end: .65rem; color: var(--text); font-size: .8rem; }
 .aw-preview {
   --aw-preview-radius: .7rem;
   display: grid;
@@ -61,7 +60,6 @@
   border-radius: var(--aw-preview-radius);
   box-shadow: 0 .35rem 1rem rgb(39 29 55 / 6%);
   container: aw-frame / inline-size;
-  zoom: var(--aw-scale, 1);
 }
 
 .workshop-demo:has(.aw-frame[data-theme="light"]) {
@@ -835,17 +833,13 @@
   border-block-start: 1px solid var(--rule);
 }
 
-.aw-workshop-reflection-body {
+.aw-workshop-reflection {
   display: grid;
-  gap: .85rem;
+  grid-template-columns: var(--platform-columns);
+  column-gap: var(--platform-gap);
 }
 
-@media (min-width: 56rem) {
-  .aw-workshop-reflection-body {
-    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-    column-gap: clamp(1.5rem, 4vw, 3.5rem);
-  }
-}
+.aw-workshop-reflection > .platform-introduction { grid-column: -2 / -1; }
 
 .aw-chat {
   --aw-chat-light: 202 193 225;
@@ -1312,7 +1306,7 @@
   --aw-page-header: calc(var(--header-height) + env(safe-area-inset-top));
   position: relative;
   z-index: 2;
-  border-radius: calc(var(--aw-preview-radius) * var(--aw-scale, 1));
+  border-radius: var(--aw-preview-radius);
   background: rgb(0 0 0 / 52%);
 }
 

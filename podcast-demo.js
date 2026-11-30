@@ -57,6 +57,9 @@
   const status = demo.querySelector('[data-podcast-status]');
   const playIcon = demo.querySelector('[data-podcast-play-icon]');
   const pauseIcon = demo.querySelector('[data-podcast-pause-icon]');
+  const fit = demo.querySelector('.podcast-fit');
+  const phone = demo.querySelector('.podcast-phone');
+  const header = document.querySelector('.site-header');
 
   const favourites = new Set();
   try {
@@ -72,6 +75,27 @@
   let autoplay = false;
   let drag = null;
   let cardAnimation;
+  let phoneScale = 1;
+
+  function fitPhone() {
+    const width = demo.clientWidth;
+    if (!width) return;
+
+    // Measure the original layout while reserving the scaled space in the page.
+    const nativeWidth = `${width}px`;
+    if (fit.style.getPropertyValue('--podcast-native-width') !== nativeWidth) {
+      fit.style.setProperty('--podcast-native-width', nativeWidth);
+    }
+    const height = phone.offsetHeight;
+    const headerHeight = header?.getBoundingClientRect().height ?? 0;
+    const availableHeight = document.documentElement.clientHeight - headerHeight - 16;
+    if (!height || availableHeight <= 0) return;
+
+    const scale = Math.min(1, availableHeight / height);
+    if (Math.abs(phoneScale - scale) < .0001) return;
+    phoneScale = scale;
+    fit.style.setProperty('--podcast-fit-scale', phoneScale);
+  }
 
   function formatTime(seconds) {
     const whole = Math.floor(seconds);
@@ -257,8 +281,8 @@
   });
   deck.addEventListener('pointermove', event => {
     if (drag?.pointer !== event.pointerId) return;
-    const horizontal = event.clientX - drag.x;
-    const vertical = event.clientY - drag.y;
+    const horizontal = (event.clientX - drag.x) / phoneScale;
+    const vertical = (event.clientY - drag.y) / phoneScale;
     if (Math.abs(horizontal) <= Math.abs(vertical) || reducedMotion.matches) return;
     lane.style.setProperty('--podcast-drag', `${Math.max(-72, Math.min(72, horizontal * .55))}px`);
   });
@@ -270,8 +294,8 @@
 
   deck.addEventListener('pointerup', event => {
     if (drag?.pointer !== event.pointerId) return;
-    const horizontal = event.clientX - drag.x;
-    const vertical = event.clientY - drag.y;
+    const horizontal = (event.clientX - drag.x) / phoneScale;
+    const vertical = (event.clientY - drag.y) / phoneScale;
     clearDrag();
     if (Math.abs(horizontal) >= Math.max(42, deck.clientWidth * .15) && Math.abs(horizontal) > Math.abs(vertical) * 1.25) {
       browse(horizontal < 0 ? 1 : -1);
@@ -297,4 +321,10 @@
   actions.rewind.disabled = false;
   showEpisode();
   demo.hidden = false;
+  fitPhone();
+  window.addEventListener('resize', fitPhone, { passive: true });
+  const fitObserver = new ResizeObserver(fitPhone);
+  fitObserver.observe(demo);
+  fitObserver.observe(phone);
+  if (header) fitObserver.observe(header);
 })();

@@ -68,17 +68,7 @@
   border-block-start: 0;
 }
 
-.kiosk-problem-row {
-  row-gap: 0;
-  line-height: 1.65;
-}
-
-.kiosk-problem-heading { grid-column: 1 / -1; }
-.kiosk-problem-row > p:first-of-type { max-width: 52ch; }
-
-@media (max-width: 43rem) {
-  .kiosk-problem-row > p + p { margin-block-start: .85rem; }
-}
+.kiosk-problem-row { display: block; }
 
 .kiosk-case-notes {
   min-width: 0;
@@ -195,9 +185,6 @@
 .kiosk-voucher-section { row-gap: clamp(1.25rem, 2.8vw, 2rem); }
 
 .kiosk-voucher-example {
-  --kiosk-voucher-banner-size: clamp(6.25rem, 12.3cqw, 11rem);
-  --kiosk-voucher-pad: clamp(.9rem, 1.7cqw, 1.65rem);
-  --kiosk-voucher-radius: clamp(.65rem, 1.55cqw, 1.4rem);
   --kiosk-voucher-green: #0b2934;
   --kiosk-voucher-banner: linear-gradient(180deg, #071c2980, #071c2940 48%, #071c2994), url("assets/kiosk/ticket-estuary-original.jpg");
   grid-column: 1 / -1;
@@ -242,6 +229,10 @@
 #kiosk-badge-photo-declined { accent-color: var(--kiosk-photo-declined); }
 
 .kiosk-voucher-ticket {
+  /* Size the two parts and their contents against the width of the same print. */
+  --kiosk-voucher-banner-size: 12.3cqi;
+  --kiosk-voucher-pad: 1.7cqi;
+  --kiosk-voucher-radius: 1.55cqi;
   position: relative;
   isolation: isolate;
   display: grid;
@@ -264,7 +255,7 @@
 
 .kiosk-voucher-part {
   display: grid;
-  grid-template-rows: var(--kiosk-voucher-banner-size) minmax(clamp(8rem, 15.8cqw, 14rem), 1fr);
+  grid-template-rows: var(--kiosk-voucher-banner-size) minmax(15.8cqi, 1fr);
   min-width: 0;
 }
 
@@ -274,7 +265,7 @@
   position: absolute;
   z-index: 1;
   inset: 0 auto 0 0;
-  border-inline-start: 2px dashed #ffffffdf;
+  border-inline-start: .152cqi dashed #ffffffdf;
   content: "";
 }
 
@@ -282,13 +273,13 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: .35rem;
+  gap: .427cqi;
   padding: var(--kiosk-voucher-pad);
 }
 
 .kiosk-voucher-mark {
   color: #fff;
-  font-size: clamp(.65rem, 1.06cqw, .9rem);
+  font-size: 1.06cqi;
   font-weight: 750;
   line-height: 1.25;
   letter-spacing: .18em;
@@ -298,21 +289,21 @@
 .kiosk-voucher-event, .kiosk-voucher-identity {
   display: flex;
   align-items: baseline;
-  gap: .45rem clamp(.65rem, 1.8cqw, 1.6rem);
+  gap: .549cqi 1.8cqi;
 }
 
 .kiosk-voucher-identity { justify-content: space-between; align-items: start; }
 
 .kiosk-voucher-date {
   flex-shrink: 0;
-  font-size: clamp(.95rem, 1.8cqw, 1.55rem);
+  font-size: 1.8cqi;
   font-weight: 650;
   line-height: 1.1;
   text-transform: uppercase;
 }
 
 .kiosk-voucher-workshop {
-  font-size: clamp(.86rem, 1.53cqw, 1.32rem);
+  font-size: 1.53cqi;
   line-height: 1.2;
   text-wrap: balance;
 }
@@ -321,7 +312,7 @@
   padding: .17em .24em .15em;
   border-radius: .2em;
   background: #050708;
-  font-size: clamp(1.65rem, 4.05cqw, 3.5rem);
+  font-size: 4.05cqi;
   font-weight: 500;
   line-height: .97;
 }
@@ -337,19 +328,19 @@
 .kiosk-voucher-badge {
   display: grid;
   align-content: end;
-  gap: clamp(.45rem, 1.1cqw, .9rem);
+  gap: 1.1cqi;
   background: var(--kiosk-photo-permitted);
 }
 
 .kiosk-voucher-name {
-  font-size: clamp(2.1rem, 6.16cqw, 5.5rem);
+  font-size: 6.16cqi;
   font-weight: 400;
   line-height: 1.02;
   letter-spacing: -.04em;
 }
 
 .kiosk-voucher-photo-status {
-  font-size: clamp(.75rem, 1.25cqw, 1rem);
+  font-size: 1.22cqi;
   font-weight: 650;
   line-height: 1.25;
 }
@@ -363,63 +354,43 @@
 .kiosk-voucher-redeem {
   display: grid;
   grid-template-columns: minmax(0, 1fr) max-content;
-  gap: clamp(.65rem, 2.05cqw, 1.7rem);
+  gap: 2.05cqi;
   align-items: center;
 }
 
 .kiosk-voucher-type {
-  font-size: clamp(1rem, 1.8cqw, 1.55rem);
+  font-size: 1.8cqi;
   font-weight: 550;
   line-height: 1.2;
 }
 
 .kiosk-voucher-instructions {
   display: grid;
-  gap: clamp(.45rem, .8cqw, .8rem);
+  gap: .8cqi;
 }
 
 .kiosk-voucher-reference {
   display: grid;
   justify-items: center;
-  gap: .28rem;
-  font: 600 clamp(.68rem, 1cqw, .88rem)/1.15 ui-monospace, monospace;
+  gap: .341cqi;
+  font: 600 1cqi/1.15 ui-monospace, monospace;
   white-space: nowrap;
 }
 
 .kiosk-voucher-steps {
   display: grid;
-  gap: .35rem;
+  gap: .427cqi;
   margin: 0;
   padding-inline-start: 1.4em;
-  font-size: clamp(.875rem, 1.25cqw, 1.05rem);
+  font-size: 1.25cqi;
   line-height: 1.4;
   overflow-wrap: anywhere;
 }
 
 .kiosk-voucher-reference .kiosk-voucher-qr {
-  width: 111px;
+  width: 8.46cqi;
   height: auto;
   background: #fff;
-}
-
-@container (max-width: 41rem) {
-  .kiosk-voucher-ticket {
-    --kiosk-voucher-banner-size: 7rem;
-    --kiosk-voucher-pad: 1rem;
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .kiosk-voucher-ticket::before { display: none; }
-  .kiosk-voucher-part { grid-template-rows: var(--kiosk-voucher-banner-size) auto; }
-  .kiosk-voucher-head { background: var(--kiosk-voucher-banner) 26% center / cover; }
-  .kiosk-voucher-stub .kiosk-voucher-head { background-position: 76% center; }
-  .kiosk-voucher-body { margin-block-start: calc(-1 * var(--kiosk-voucher-radius)); }
-  .kiosk-voucher-badge { min-block-size: 5.75rem; }
-  .kiosk-voucher-stub::before { inset: 0 0 auto; border-inline-start: 0; border-block-start: 2px dashed #ffffffdf; }
-}
-
-@container (max-width: 24rem) {
-  .kiosk-voucher-reference .kiosk-voucher-qr { width: 74px; }
 }
 
 .kiosk-demo {
@@ -439,17 +410,11 @@
 
 .kiosk-demo > .consent-journey-copy { margin-block-end: clamp(1rem, 3vw, 1.65rem); }
 
-.kiosk-scale-note {
-  margin-block-start: .6rem;
-  font-size: .875rem;
-}
-
 .kiosk-demo-stage {
   display: grid;
   min-inline-size: 61rem;
   grid-template-columns: [controls] minmax(0, 1fr) [device] var(--kiosk-width) [spacer] minmax(0, 1fr);
   column-gap: clamp(.75rem, 2vw, 1.25rem);
-  zoom: var(--kiosk-scale, 1);
 }
 
 .kiosk-tools {

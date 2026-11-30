@@ -9,6 +9,12 @@
   --podcast-inset: inset .14rem .19rem .36rem #35385c1b, inset -.14rem -.19rem .32rem #ffffffb8;
   width: min(100%, 27rem);
   margin: clamp(1.15rem, 4vw, 2.25rem) auto 0;
+}
+
+.podcast-fit {
+  inline-size: var(--podcast-native-width, 100%);
+  margin-inline: auto;
+  zoom: var(--podcast-fit-scale, 1);
   container-type: inline-size;
 }
 

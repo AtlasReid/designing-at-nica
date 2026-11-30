@@ -12,7 +12,6 @@
 .vv-intro p { max-width: 68ch; }
 
 .vv-preview { min-inline-size: 0; contain: inline-size; }
-.vv-mobile-note { margin-block-end: .65rem; color: var(--text); font-size: .8rem; }
 
 .vv-workbench, .vv-dialog {
   --vv-accent: #7134e8;
@@ -44,7 +43,6 @@
   border-radius: .7rem;
   box-shadow: 0 .35rem 1rem rgb(39 29 55 / 6%);
   container: vv-workbench / inline-size;
-  zoom: var(--vv-scale, 1);
 }
 
 .vv-workbench:has(.vv-notice:not([hidden])) { --vv-controls-clearance: 15rem; }
@@ -706,11 +704,11 @@
 
 .vv-overlay-view {
   position: sticky;
-  inset-block-start: calc(var(--vv-header-inset) / var(--vv-scale, 1));
+  inset-block-start: var(--vv-header-inset);
   display: grid;
   grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   place-items: center;
-  block-size: min(100%, calc((100dvh - var(--vv-header-inset)) / var(--vv-scale, 1)));
+  block-size: min(100%, calc(100dvh - var(--vv-header-inset)));
   padding: .75rem;
 }
 

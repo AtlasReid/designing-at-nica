@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="survey-demo.css">
   <link rel="stylesheet" href="survey-results.css">
   <link rel="stylesheet" href="podcast-demo.css">
+  <link rel="stylesheet" href="prototype-window.css">
   <script src="navigation.js" defer></script>
   <script src="consent-signature.js" defer></script>
   <script src="consent-receipt-logo.js" defer></script>
@@ -24,6 +25,8 @@
   <script src="survey-results.js" defer></script>
   <script src="survey-demo.js" defer></script>
   <script src="podcast-demo.js" defer></script>
+  <script src="prototype-window.js" defer></script>
+  <script src="prototype-layout.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -115,15 +118,15 @@
             </div>
           </div>
 
-          <section class="consent-showcase" id="consent-demo" aria-labelledby="consent-demo-title">
+          <section class="consent-showcase" id="consent-demo" aria-labelledby="consent-demo-title" data-prototype-section="consent">
             <header class="consent-showcase-header">
               <div class="consent-intro consent-journey-copy">
                 <h4 id="consent-demo-title">Try the 2023 consent flow</h4>
-                <p>Use the controls to open the same form from an email in Safari or from the event tablet. Review each permission, then sign.</p>
+                <p class="prototype-desktop">Use the controls to open the same form from an email in Safari or from the event tablet. Review each permission, then sign.</p>
               </div>
             </header>
 
-            <div class="consent-stage" data-consent-demo data-mode="portrait">
+            <div class="consent-stage prototype-desktop" data-prototype-live data-consent-demo data-mode="portrait">
               <div class="consent-prototype-controls">
                 <div class="consent-route-switch" role="group" aria-label="How the form was opened">
                   <button type="button" data-route="email" aria-pressed="true">Emailed invitation</button>
@@ -284,8 +287,16 @@
                 <button type="button" class="consent-reset" data-reset>Restart demo</button>
               </div>
             </div>
+            <figure class="prototype-fallback">
+              <figcaption>
+                <span class="prototype-mobile-note">Sorry, this prototype was designed for desktop. You can still try it, though some controls may be too small or may not work as expected.</span>
+                <span class="prototype-short-note">This window is too short to show the full interactive prototype at its original size.</span>
+                <a class="prototype-window-link" href="?prototype=consent" target="_blank" rel="noopener">Open prototype in a new window</a>
+              </figcaption>
+              <img src="assets/prototype-previews/consent-2023.png" width="1408" height="1880" loading="lazy" decoding="async" alt="The 2023 consent form in Safari on the simulated tablet, showing the workshop and a permission card.">
+            </figure>
             <p class="consent-credits consent-fine-print">The Voice logo belongs to NICA. The Adobe Sign name and logo are Adobe trademarks. The signature, staff sign-in and email delivery are simulated.</p>
-            <noscript><p>The interactive walkthrough requires JavaScript.</p></noscript>
+            <noscript><p class="prototype-desktop">The interactive walkthrough requires JavaScript.</p></noscript>
           </section>
 
           <section class="consent-journey-row" aria-labelledby="consent-staff-design">
@@ -339,11 +350,13 @@
 
           <div class="consent-journey">
             <section class="consent-journey-row kiosk-problem-row" aria-labelledby="kiosk-problem">
-              <div class="consent-journey-copy kiosk-problem-heading">
+              <div class="consent-journey-copy">
                 <h4 id="kiosk-problem">The problem</h4>
               </div>
-              <p>I was asked to make check-in easier at The Catalyst. Staff printed every badge before the event, then searched for the right one as each person arrived. They also checked which event the person was attending, whether consent was complete and whether they had agreed to photography.</p>
-              <p>Some Voice events had more than 100 people and several breakout rooms. Two events could run at the same time in nearby rooms, so a check-in mistake could send someone to the wrong place.</p>
+              <div class="project-copy">
+                <p>I was asked to make check-in easier at The Catalyst. Staff printed every badge before the event, then searched for the right one as each person arrived. They also checked which event the person was attending, whether consent was complete and whether they had agreed to photography.</p>
+                <p>Some Voice events had more than 100 people and several breakout rooms. Two events could run at the same time in nearby rooms, so a check-in mistake could send someone to the wrong place.</p>
+              </div>
             </section>
 
             <div class="consent-journey-row">
@@ -363,13 +376,12 @@
             </div>
           </div>
 
-          <section class="kiosk-demo" id="voice-kiosk-demo" data-kiosk-demo aria-labelledby="kiosk-demo-title" hidden>
+          <section class="kiosk-demo" id="voice-kiosk-demo" data-kiosk-demo aria-labelledby="kiosk-demo-title" data-prototype-section="kiosk">
             <div class="consent-journey-copy">
               <h4 id="kiosk-demo-title">Try the 2024 kiosk flow</h4>
-              <p>Enter a six-digit code on the kiosk, or use the controls beside it to scan the sample QR code or play either sample code.</p>
-              <p class="kiosk-scale-note" data-kiosk-scale-note hidden>This prototype was designed for desktop. The full layout is scaled to fit this screen.</p>
+              <p class="prototype-desktop">Enter a six-digit code on the kiosk, or use the controls beside it to scan the sample QR code or play either sample code.</p>
             </div>
-            <div class="kiosk-demo-stage" data-kiosk-demo-stage>
+            <div class="kiosk-demo-stage prototype-desktop" data-prototype-live data-kiosk-demo-stage hidden>
             <div class="kiosk-device">
               <div class="kiosk-display">
                 <section class="kiosk-screen" data-kiosk-screen="idle" aria-labelledby="kiosk-idle-title">
@@ -645,6 +657,14 @@
             </div>
             <p class="consent-fine-print kiosk-credits">The workshop, participant and check-in codes are fictional. QR scanning and badge printing are simulated.</p>
             </div>
+            <figure class="prototype-fallback">
+              <figcaption>
+                <span class="prototype-mobile-note">Sorry, this prototype was designed for desktop. You can still try it, though some controls may be too small or may not work as expected.</span>
+                <span class="prototype-short-note">This window is too short to show the full interactive prototype at its original size.</span>
+                <a class="prototype-window-link" href="?prototype=kiosk" target="_blank" rel="noopener">Open prototype in a new window</a>
+              </figcaption>
+              <img src="assets/prototype-previews/kiosk-2024.png" width="1088" height="1918" loading="lazy" decoding="async" alt="The 2024 kiosk check-in screen, with a numeric keypad for entering a six-digit code.">
+            </figure>
 
             <template data-kiosk-event-details>
               <div class="kiosk-event">
@@ -682,7 +702,7 @@
               <p>A facilitator could correct the badge or update the attendee’s photography choice.</p>
             </template>
           </section>
-          <noscript><p>The kiosk prototype requires JavaScript.</p></noscript>
+          <noscript><p class="prototype-desktop">The kiosk prototype requires JavaScript.</p></noscript>
 
           <details class="kiosk-process" id="kiosk-process">
             <summary class="kiosk-process-summary">Design process</summary>
@@ -864,13 +884,12 @@
                 <p>I designed a dense desktop workspace for researchers who needed control over the setup. The outer panels defined the virtual participants and activities. The centre showed who was taking part and what they were being asked to do. Opening a profile or task revealed its details without losing the wider workshop.</p>
               </section>
             </div>
-            <section class="validate-demo" data-validate-demo aria-labelledby="validate-prototype" hidden>
+            <section class="validate-demo" data-validate-demo aria-labelledby="validate-prototype" data-prototype-section="validate">
               <header class="vv-intro consent-journey-copy">
                 <h4 id="validate-prototype">Try the prototype</h4>
-                <p>Explore a fictional workshop about a community repair session. Open a participant or task to see its details, then run the workshop to see example results.</p>
+                <p class="prototype-desktop">Explore a fictional workshop about a community repair session. Open a participant or task to see its details, then run the workshop to see example results.</p>
               </header>
-              <p class="vv-mobile-note" data-vv-mobile-note hidden>This prototype was designed for desktop. The full layout is scaled to fit this screen.</p>
-              <div class="vv-preview" data-vv-preview>
+              <div class="vv-preview prototype-desktop" data-prototype-live data-vv-preview hidden>
               <div class="vv-workbench">
                 <header class="vv-topbar" data-vv-window>
                   <div class="vv-breadcrumb" aria-label="Workshop location">
@@ -1064,6 +1083,14 @@
                 </div>
               </div>
               </div>
+              <figure class="prototype-fallback">
+                <figcaption>
+                  <span class="prototype-mobile-note">Sorry, this prototype was designed for desktop. You can still try it, though some controls may be too small or may not work as expected.</span>
+                  <span class="prototype-short-note">This window is too short to show the full interactive prototype at its original size.</span>
+                  <a class="prototype-window-link" href="?prototype=validate" target="_blank" rel="noopener">Open prototype in a new window</a>
+                </figcaption>
+                <img src="assets/prototype-previews/validate-with-voice.png" width="2624" height="1410" loading="lazy" decoding="async" alt="The Validate with Voice workspace, with separate panels for participant criteria, the roster, tasks and workshop setup.">
+              </figure>
               <p class="vv-credit">The original workshop interface was based on <a href="https://www.untitledui.com/changelog" target="_blank" rel="noopener">Untitled UI 2.7</a> by Jordan Hughes.</p>
             </section>
             <div class="consent-journey-row">
@@ -1076,12 +1103,27 @@
               <section class="vv-sketch consent-journey-copy" aria-labelledby="validate-sketch-title">
                 <h4 id="validate-sketch-title">Early workshop sketches</h4>
                 <figure>
-                  <a href="assets/validate/workshop-sketch.jpg" target="_blank" rel="noopener" aria-label="Open the workshop sketches in a new tab"><img src="assets/validate/workshop-sketch.jpg" width="2400" height="1799" loading="lazy" decoding="async" alt="Paper sketches and sticky notes mapping the virtual workshop from participant setup to follow-up with real Voice members."></a>
-                  <figcaption>The final step in the sketch was to take the questions to Voice® members.</figcaption>
+                  <div class="consent-screenshot-frame">
+                    <img src="assets/validate/workshop-sketch.jpg" width="2400" height="1799" loading="lazy" decoding="async" alt="Paper sketches and sticky notes mapping the virtual workshop from participant setup to follow-up with real Voice members.">
+                  </div>
+                  <button class="consent-screenshot-action consent-screenshot-expand" type="button" data-expand-consent-screenshot aria-haspopup="dialog" aria-controls="early-workshop-sketches-dialog" hidden>Expand screenshot</button>
+                  <figcaption id="validate-sketch-caption">The final step in the sketch was to take the questions to Voice® members.</figcaption>
                 </figure>
               </section>
             </div>
           </div>
+          <dialog class="consent-screenshot-dialog" id="early-workshop-sketches-dialog" aria-labelledby="early-workshop-sketches-title" aria-describedby="validate-sketch-caption">
+            <header class="consent-screenshot-toolbar">
+              <h4 id="early-workshop-sketches-title">Early workshop sketches</h4>
+              <div>
+                <button class="consent-screenshot-action" type="button" data-consent-screenshot-zoom>Zoom in</button>
+                <form method="dialog"><button class="consent-screenshot-action" autofocus>Close</button></form>
+              </div>
+            </header>
+            <div class="consent-screenshot-viewport" role="region" aria-label="Screenshot preview" tabindex="0">
+              <img src="assets/validate/workshop-sketch.jpg" width="2400" height="1799" loading="lazy" decoding="async" alt="Paper sketches and sticky notes mapping the virtual workshop from participant setup to follow-up with real Voice members.">
+            </div>
+          </dialog>
         </article>
         <article class="project case-study" id="ai-workshop" aria-labelledby="ai-workshop-title" tabindex="-1">
           <h3 id="ai-workshop-title">AI Workshop</h3>
@@ -1099,13 +1141,12 @@
                 <p>Each coloured bar tracked one participant completing one activity. The workshop waited for everyone to finish before moving on. I repeated the bars in the header so someone returning after an hour could see the whole group’s progress at a glance.</p>
               </section>
             </div>
-            <section class="workshop-demo" data-workshop-demo aria-labelledby="ai-workshop-prototype" hidden>
+            <section class="workshop-demo" data-workshop-demo aria-labelledby="ai-workshop-prototype" data-prototype-section="workshop">
               <header class="aw-intro consent-journey-copy">
                 <h4 id="ai-workshop-prototype">Try the virtual workshop</h4>
-                <p>Run the fictional Nutriverse workshop and follow the coloured bars as both groups complete the same activities. In Interrogations, read prepared answers, leave feedback and ask follow-up questions.</p>
+                <p class="prototype-desktop">Run the fictional Nutriverse workshop and follow the coloured bars as both groups complete the same activities. In Interrogations, read prepared answers, leave feedback and ask follow-up questions.</p>
               </header>
-              <p class="aw-mobile-note" data-aw-mobile-note hidden>This prototype was designed for desktop. The full layout is scaled to fit this screen.</p>
-              <div class="aw-preview" data-aw-preview>
+              <div class="aw-preview prototype-desktop" data-prototype-live data-aw-preview hidden>
                 <div class="aw-frame" data-aw-frame data-theme="dark">
                   <header class="aw-topbar">
                     <div class="aw-toolbar">
@@ -1225,6 +1266,14 @@
                   </div>
                 </div>
               </div>
+              <figure class="prototype-fallback">
+                <figcaption>
+                  <span class="prototype-mobile-note">Sorry, this prototype was designed for desktop. You can still try it, though some controls may be too small or may not work as expected.</span>
+                  <span class="prototype-short-note">This window is too short to show the full interactive prototype at its original size.</span>
+                  <a class="prototype-window-link" href="?prototype=workshop" target="_blank" rel="noopener">Open prototype in a new window</a>
+                </figcaption>
+                <img src="assets/prototype-previews/virtual-workshop.png" width="2624" height="1504" loading="lazy" decoding="async" alt="The Nutriverse virtual workshop summary with activity tabs, participant progress bars and the food and drink cover image.">
+              </figure>
             </section>
             <section class="consent-journey-row aw-platform-outcome" aria-labelledby="aw-platform-outcome-title">
               <div class="consent-journey-copy">
@@ -1298,11 +1347,11 @@
                   </form>
                 </div>
               </section>
-              <section class="aw-survey-study consent-journey-copy" id="ai-survey" aria-labelledby="aw-survey-title">
+              <section class="aw-survey-study consent-journey-copy" id="ai-survey" aria-labelledby="aw-survey-title" data-prototype-section="survey">
                 <h4 id="aw-survey-title">AI Survey</h4>
                 <p>AI Survey grew from the virtual-participant tools we had already created for AI Workshop. I adapted that foundation into a survey experience that leaned more towards human participants and a more human-centred approach, with a visual language inspired by Microsoft Zune.</p>
                 <p>I see it as an attempt to materialise some of the concerns I had about AI Workshop by restoring more emphasis to human participation, although it still did not go far enough. Working across NICA’s AI platform taught me a great deal, and those lessons shaped the reflection that follows.</p>
-                <div class="as-app" data-ai-survey hidden aria-label="AI Survey prototype">
+                <div class="as-app prototype-desktop" data-prototype-live data-ai-survey hidden aria-label="AI Survey prototype">
                   <div class="as-rail" aria-hidden="true">
                     <span class="as-brand"><img src="assets/survey/brand.svg" alt=""></span>
                     <div class="as-rail-group">
@@ -1336,19 +1385,25 @@
                     <p class="as-visually-hidden" data-as-announce role="status"></p>
                   </div>
                 </div>
-                <footer class="as-footer" data-as-footer hidden>
+                <footer class="as-footer prototype-desktop" data-prototype-live data-as-footer hidden>
                   <span>Interactive demo · Sample responses</span>
                   <button class="as-button as-button--quiet" type="button" data-as-action="reset">Restart demo</button>
                 </footer>
+                <figure class="prototype-fallback">
+                  <figcaption>
+                    <span class="prototype-mobile-note">Sorry, this prototype was designed for desktop. You can still try it, though some controls may be too small or may not work as expected.</span>
+                    <span class="prototype-short-note">This window is too short to show the full interactive prototype at its original size.</span>
+                    <a class="prototype-window-link" href="?prototype=survey" target="_blank" rel="noopener">Open prototype in a new window</a>
+                  </figcaption>
+                  <img src="assets/prototype-previews/ai-survey.png" width="2624" height="1928" loading="lazy" decoding="async" alt="The first step of AI Survey, with demographic options on the left and the control for proceeding to Participants on the right.">
+                </figure>
               </section>
-              <section class="aw-workshop-reflection consent-journey-copy" aria-labelledby="aw-workshop-reflection-title">
-                <h4 id="aw-workshop-reflection-title">What I took from this work</h4>
-                <div class="aw-workshop-reflection-body">
-                  <div>
+              <section class="aw-workshop-reflection" aria-labelledby="aw-workshop-reflection-title">
+                <div class="platform-introduction">
+                  <h4 id="aw-workshop-reflection-title">What I took from this work</h4>
+                  <div class="project-copy">
                     <p>Many of these microinteractions were never built. I understand the practical reasons much better now, but designing them was some of the work I enjoyed most. On a large engineering project, there are limits to what a designer can change. Small interactions became one place where I could still add care: a clear status, a useful transition or a moment that made an otherwise routine system feel a little more human.</p>
                     <p>That work also made me more cautious about AI-generated insight. A model may help a team explore a question, but I do not think it should replace an opportunity for a real Voice<sup class="registered-mark">®</sup> member to contribute, especially when the biases shaping its output are difficult to see or challenge. Voice<sup class="registered-mark">®</sup> mattered because people could shape the work directly, not simply because their experiences could be turned into an output.</p>
-                  </div>
-                  <div>
                     <p>I understood NICA’s business reasons for exploring this direction, and I approached the brief professionally throughout. I can value the craft in these interactions while still believing that research direction and strategic insight should begin with people.</p>
                     <p>That tension was also one reason I moved to the IoCT team. I wanted to work more directly with small and medium-sized enterprises, charities and third-sector organisations, and to explore how people and AI tools could contribute to change together, one small step at a time.</p>
                   </div>
@@ -1373,68 +1428,70 @@
           <h3 id="ai-podcast-app-title">AI Podcast App</h3>
           <p class="project-copy">This is the last piece of design work from my time on the Ageing Intelligence<sup class="registered-mark">®</sup> platform that I can share publicly. I continued working on other designs before moving to the Internet of Caring Things (IoCT) team, but those were developed further and are not included in this portfolio.</p>
           <section class="podcast-demo" data-podcast-demo aria-label="Longevity Lens prototype" hidden>
-            <div class="podcast-phone">
-              <div class="podcast-screen">
-                <header class="podcast-brand">
-                  <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" fill="currentColor">
-                    <path d="M4 2l3 5v17a4 4 0 0 0 4 4h13l2 3H11a7 7 0 0 1-7-7zM10 10l3 5v8h8l2 3H13a3 3 0 0 1-3-3z"/>
-                  </svg>
-                  <span>Longevity Lens</span>
-                </header>
-                <div class="podcast-categories" role="group" aria-label="Episode categories">
-                  <button type="button" data-podcast-category="stocks" aria-pressed="true">Stocks</button>
-                  <button type="button" data-podcast-category="innovations" aria-pressed="false">Innovations</button>
-                </div>
-                <div class="podcast-deck" data-podcast-deck tabindex="0" role="group" aria-label="Episode card. Use the left and right arrow keys to browse.">
-                  <div class="podcast-card-lane" data-podcast-lane>
-                    <div class="podcast-card podcast-card-peek" data-podcast-peek="previous" aria-hidden="true" hidden></div>
-                    <article class="podcast-card" data-podcast-card>
-                      <img class="podcast-art" data-podcast-art alt="" width="600" height="400" draggable="false" hidden>
-                      <div class="podcast-card-copy">
-                        <p class="podcast-source" data-podcast-source></p>
-                        <h5 data-podcast-title aria-live="polite"></h5>
-                        <p class="podcast-company" data-podcast-company hidden></p>
-                        <p class="podcast-summary" data-podcast-summary></p>
-                      </div>
-                    </article>
-                    <div class="podcast-card podcast-card-peek" data-podcast-peek="next" aria-hidden="true" hidden></div>
-                  </div>
-                </div>
-                <div class="podcast-browse" role="group" aria-label="Browse episodes">
-                  <button type="button" data-podcast-action="previous" aria-label="Previous episode">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
-                  </button>
-                  <button type="button" data-podcast-action="next" aria-label="Next episode">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
-                  </button>
-                </div>
-                <div class="podcast-autoplay">
-                  <div>
-                    <h5 id="podcast-autoplay-label">Autoplay</h5>
-                    <p id="podcast-autoplay-description">Play the next episode automatically.</p>
-                  </div>
-                  <button class="podcast-switch" type="button" data-podcast-action="autoplay" role="switch" aria-checked="false" aria-labelledby="podcast-autoplay-label" aria-describedby="podcast-autoplay-description"><span></span></button>
-                </div>
-                <div class="podcast-timeline">
-                  <input class="podcast-progress" data-podcast-progress type="range" min="0" max="1" step="0.1" value="0" aria-label="Playback position" disabled>
-                  <p data-podcast-time>0:00 / —</p>
-                </div>
-                <div class="podcast-controls" role="group" aria-label="Playback controls">
-                  <button type="button" data-podcast-action="rewind" aria-label="Rewind 30 seconds" disabled>
-                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14 3 9 8l5 4M10 8.2a11 11 0 1 1-4.8 6.5"/><text x="16" y="21.5" text-anchor="middle" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="10" font-weight="750">30</text></svg>
-                  </button>
-                  <button type="button" data-podcast-action="play" aria-label="Play episode">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path data-podcast-play-icon d="M8 5l12 7-12 7z" fill="currentColor" stroke="none"/>
-                      <path data-podcast-pause-icon d="M9 6v12m6-12v12" hidden/>
+            <div class="podcast-fit">
+              <div class="podcast-phone">
+                <div class="podcast-screen">
+                  <header class="podcast-brand">
+                    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" fill="currentColor">
+                      <path d="M4 2l3 5v17a4 4 0 0 0 4 4h13l2 3H11a7 7 0 0 1-7-7zM10 10l3 5v8h8l2 3H13a3 3 0 0 1-3-3z"/>
                     </svg>
-                  </button>
-                  <button type="button" data-podcast-action="favourite" aria-label="Favourite episode" aria-pressed="false">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.3.9-4.55 4.43 1.07 6.27-5.62-2.97-5.62 2.97 1.07-6.27L2.9 9.6l6.3-.9z"/></svg>
-                  </button>
-                  <button type="button" data-podcast-action="skip" aria-label="Skip episode">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6l10 6-10 6zM19 6v12"/></svg>
-                  </button>
+                    <span>Longevity Lens</span>
+                  </header>
+                  <div class="podcast-categories" role="group" aria-label="Episode categories">
+                    <button type="button" data-podcast-category="stocks" aria-pressed="true">Stocks</button>
+                    <button type="button" data-podcast-category="innovations" aria-pressed="false">Innovations</button>
+                  </div>
+                  <div class="podcast-deck" data-podcast-deck tabindex="0" role="group" aria-label="Episode card. Use the left and right arrow keys to browse.">
+                    <div class="podcast-card-lane" data-podcast-lane>
+                      <div class="podcast-card podcast-card-peek" data-podcast-peek="previous" aria-hidden="true" hidden></div>
+                      <article class="podcast-card" data-podcast-card>
+                        <img class="podcast-art" data-podcast-art alt="" width="600" height="400" draggable="false" hidden>
+                        <div class="podcast-card-copy">
+                          <p class="podcast-source" data-podcast-source></p>
+                          <h5 data-podcast-title aria-live="polite"></h5>
+                          <p class="podcast-company" data-podcast-company hidden></p>
+                          <p class="podcast-summary" data-podcast-summary></p>
+                        </div>
+                      </article>
+                      <div class="podcast-card podcast-card-peek" data-podcast-peek="next" aria-hidden="true" hidden></div>
+                    </div>
+                  </div>
+                  <div class="podcast-browse" role="group" aria-label="Browse episodes">
+                    <button type="button" data-podcast-action="previous" aria-label="Previous episode">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+                    </button>
+                    <button type="button" data-podcast-action="next" aria-label="Next episode">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+                    </button>
+                  </div>
+                  <div class="podcast-autoplay">
+                    <div>
+                      <h5 id="podcast-autoplay-label">Autoplay</h5>
+                      <p id="podcast-autoplay-description">Play the next episode automatically.</p>
+                    </div>
+                    <button class="podcast-switch" type="button" data-podcast-action="autoplay" role="switch" aria-checked="false" aria-labelledby="podcast-autoplay-label" aria-describedby="podcast-autoplay-description"><span></span></button>
+                  </div>
+                  <div class="podcast-timeline">
+                    <input class="podcast-progress" data-podcast-progress type="range" min="0" max="1" step="0.1" value="0" aria-label="Playback position" disabled>
+                    <p data-podcast-time>0:00 / —</p>
+                  </div>
+                  <div class="podcast-controls" role="group" aria-label="Playback controls">
+                    <button type="button" data-podcast-action="rewind" aria-label="Rewind 30 seconds" disabled>
+                      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14 3 9 8l5 4M10 8.2a11 11 0 1 1-4.8 6.5"/><text x="16" y="21.5" text-anchor="middle" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="10" font-weight="750">30</text></svg>
+                    </button>
+                    <button type="button" data-podcast-action="play" aria-label="Play episode">
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path data-podcast-play-icon d="M8 5l12 7-12 7z" fill="currentColor" stroke="none"/>
+                        <path data-podcast-pause-icon d="M9 6v12m6-12v12" hidden/>
+                      </svg>
+                    </button>
+                    <button type="button" data-podcast-action="favourite" aria-label="Favourite episode" aria-pressed="false">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.3.9-4.55 4.43 1.07 6.27-5.62-2.97-5.62 2.97 1.07-6.27L2.9 9.6l6.3-.9z"/></svg>
+                    </button>
+                    <button type="button" data-podcast-action="skip" aria-label="Skip episode">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6l10 6-10 6zM19 6v12"/></svg>
+                    </button>
+                  </div>
                 </div>
               </div>
             </div>

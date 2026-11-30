@@ -1,0 +1,93 @@
+:root:has(body.prototype-window) {
+  overflow: hidden;
+  scroll-padding-top: 0;
+}
+
+body.prototype-window > :not(.prototype-window-main),
+.prototype-window-stage > :not([data-prototype-live]) {
+  display: none !important;
+}
+
+.prototype-window-main {
+  block-size: 100dvh;
+  padding: .75rem;
+  overflow: hidden;
+}
+
+.prototype-window-viewport {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  block-size: 100%;
+}
+
+.prototype-window .prototype-window-stage {
+  --header-height: 0px;
+  flex: none;
+  inline-size: 82rem;
+  max-inline-size: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  zoom: var(--prototype-window-scale, 1);
+}
+
+.prototype-window-stage.kiosk-demo { --kiosk-width: 34rem; }
+
+@media (max-width: 43rem) {
+  .prototype-window .prototype-window-stage.kiosk-demo { inline-size: var(--kiosk-width); }
+
+  .prototype-window-stage .kiosk-demo-stage {
+    min-inline-size: 0;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "device" "controls" "credits";
+    gap: .65rem;
+  }
+
+  .prototype-window-stage .kiosk-device { grid-area: device; }
+
+  .prototype-window-stage .kiosk-tools {
+    grid-area: controls;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    width: 100%;
+    margin: 0;
+  }
+
+  .prototype-window-stage .kiosk-sample-codes { display: flex; }
+
+  .prototype-window-stage .kiosk-tools button {
+    min-block-size: 3.5rem;
+    padding-inline: .5rem;
+    text-align: center;
+  }
+
+  .prototype-window-stage .kiosk-sample-code {
+    flex-direction: column;
+    justify-content: center;
+    gap: .2rem;
+    white-space: nowrap;
+  }
+
+  .prototype-window-stage .kiosk-credits { grid-area: credits; margin: 0; }
+}
+
+.prototype-window-stage .consent-stage[data-mode="landscape"] {
+  --tablet-width: min(100%, 64rem);
+}
+
+.prototype-window-stage .consent-stage[data-mode="landscape"] [data-screen="form"] {
+  width: 60%;
+  padding-inline: 0 10%;
+}
+
+.prototype-window-stage .consent-prototype-controls { justify-content: space-between; }
+.prototype-window-stage .as-app { margin-block-start: 0; }
+
+.prototype-window-stage .vv-overlay-view,
+.prototype-window-stage .aw-run-overlay-view {
+  position: absolute;
+  inset: 0;
+  block-size: 100%;
+}

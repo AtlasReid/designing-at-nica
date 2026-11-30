@@ -3,9 +3,7 @@
   if (!demo) return;
 
   const find = (name, scope = demo) => scope.querySelector(`[data-aw-${name}]`);
-  const preview = find("preview");
   const frame = find("frame");
-  const mobileNote = find("mobile-note");
   const themeButton = find("theme-toggle");
   const tools = find("tools");
   const toolsToggle = find("tools-toggle", tools);
@@ -223,14 +221,6 @@
     themeButton.querySelectorAll("[data-aw-theme-icon]").forEach((icon) => {
       icon.toggleAttribute("hidden", icon.dataset.awThemeIcon !== alternate);
     });
-  }
-
-  function fitFrame() {
-    const minimumWidth = parseFloat(getComputedStyle(frame).minInlineSize);
-    const scale = Math.min(1, preview.getBoundingClientRect().width / (minimumWidth || frame.offsetWidth));
-    if (!Number.isFinite(scale) || scale <= 0) return;
-    preview.style.setProperty("--aw-scale", scale);
-    if (mobileNote) mobileNote.hidden = scale >= 1;
   }
 
   function field(label, value, onChange, type = "input", choices) {
@@ -880,8 +870,6 @@
   replaceText(find("human-count"), String(humanPeople.length));
   setPlayState("idle");
   renderProgress();
-  demo.hidden = false;
+  find("preview").hidden = false;
   bindSetupChat();
-  fitFrame();
-  new ResizeObserver(fitFrame).observe(preview);
 })();
