@@ -1,0 +1,1483 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F8F7F3">
+  <title>Designing at NICA | Atlas Reid</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="consent-demo.css">
+  <link rel="stylesheet" href="kiosk-demo.css">
+  <link rel="stylesheet" href="validate-demo.css">
+  <link rel="stylesheet" href="workshop-demo.css">
+  <link rel="stylesheet" href="survey-demo.css">
+  <link rel="stylesheet" href="survey-results.css">
+  <link rel="stylesheet" href="podcast-demo.css">
+  <script src="navigation.js" defer></script>
+  <script src="consent-signature.js" defer></script>
+  <script src="consent-receipt-logo.js" defer></script>
+  <script src="consent-receipt.js" defer></script>
+  <script src="consent-demo.js" defer></script>
+  <script src="kiosk-demo.js" defer></script>
+  <script src="validate-demo.js" defer></script>
+  <script src="workshop-demo.js" defer></script>
+  <script src="survey-results.js" defer></script>
+  <script src="survey-demo.js" defer></script>
+  <script src="podcast-demo.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="https://atlasreid.com/" aria-label="Atlas Reid home">Atlas Reid<span>.</span></a>
+      <nav class="site-nav" aria-label="NICA portfolio">
+        <div class="nav-projects">
+          <div class="nav-project-group">
+            <p class="nav-project-label" id="nav-voice-platform">Voice<sup class="registered-mark">®</sup> Platform</p>
+            <ul class="nav-project-links" aria-labelledby="nav-voice-platform">
+              <li><a href="#voice-digital-consent"><span>Voice<sup class="registered-mark">®</sup> Digital Consent</span></a></li>
+              <li><a href="#voice-kiosk"><span>Voice<sup class="registered-mark">®</sup> Kiosk</span></a></li>
+            </ul>
+          </div>
+          <div class="nav-project-group">
+            <p class="nav-project-label" id="nav-ageing-platform">Ageing Intelligence<sup class="registered-mark">®</sup> Platform</p>
+            <ul class="nav-project-links" aria-labelledby="nav-ageing-platform">
+              <li><a href="#ageing-intelligence-platform" data-project="validate-with-voice"><span>Validate with Voice<sup class="registered-mark">®</sup></span></a></li>
+              <li><a href="#ai-workshop">AI Workshop</a></li>
+              <li><a href="#ai-podcast-app">AI Podcast App</a></li>
+            </ul>
+          </div>
+        </div>
+        <details class="nav-disclosure">
+          <summary class="nav-toggle">Projects</summary>
+          <div class="nav-panel">
+            <div class="nav-panel-group">
+              <p class="nav-project-label" id="mobile-nav-voice-platform">Voice<sup class="registered-mark">®</sup> Platform</p>
+              <ul class="nav-links" aria-labelledby="mobile-nav-voice-platform">
+                <li><a href="#voice-digital-consent"><span>Voice<sup class="registered-mark">®</sup> Digital Consent</span></a></li>
+                <li><a href="#voice-kiosk"><span>Voice<sup class="registered-mark">®</sup> Kiosk</span></a></li>
+              </ul>
+            </div>
+            <div class="nav-panel-group">
+              <p class="nav-project-label" id="mobile-nav-ageing-platform">Ageing Intelligence<sup class="registered-mark">®</sup> Platform</p>
+              <ul class="nav-links" aria-labelledby="mobile-nav-ageing-platform">
+                <li><a href="#ageing-intelligence-platform" data-project="validate-with-voice"><span>Validate with Voice<sup class="registered-mark">®</sup></span></a></li>
+                <li><a href="#ai-workshop">AI Workshop</a></li>
+                <li><a href="#ai-podcast-app">AI Podcast App</a></li>
+              </ul>
+            </div>
+          </div>
+        </details>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main" tabindex="-1">
+    <div class="cover" id="nica" tabindex="-1">
+      <p class="cover-label">National Innovation Centre for Ageing</p>
+      <h1>Designing at NICA<span aria-hidden="true">.</span></h1>
+    </div>
+
+    <section class="platform" id="voice-platform" aria-labelledby="voice-title" tabindex="-1">
+      <div class="projects">
+        <article class="project case-study" id="voice-digital-consent" aria-labelledby="voice-digital-consent-title" tabindex="-1">
+          <h2 class="project-eyebrow" id="voice-title">Voice<sup class="registered-mark">®</sup> Platform</h2>
+          <h3 id="voice-digital-consent-title">Voice<sup class="registered-mark">®</sup> Digital Consent</h3>
+          <div class="project-copy">
+            <p class="project-lead">One place to record and review consent.</p>
+          </div>
+
+          <div class="consent-journey">
+            <div class="consent-journey-row">
+              <section class="consent-journey-copy" aria-labelledby="consent-problem">
+                <h4 id="consent-problem">The problem</h4>
+                <p>When I joined NICA, consent was handled separately for each project. The Voice website had its own form. Studies and events used other forms, sometimes on paper. Because the records lived in different places, staff could not quickly see what someone had agreed to.</p>
+              </section>
+              <figure>
+                <div class="consent-screenshot-frame">
+                  <img src="assets/consent/original-voice-consent.png" width="3680" height="3054" alt="The original Voice website consent page shows an event on the left and one consent form on the right, with sections for collected data, recipients and storage." loading="lazy" decoding="async">
+                </div>
+                <button class="consent-screenshot-action consent-screenshot-expand" type="button" data-expand-consent-screenshot aria-haspopup="dialog" aria-controls="original-consent-screenshot-dialog" hidden>Expand screenshot</button>
+                <figcaption>Original Voice website consent page</figcaption>
+              </figure>
+            </div>
+
+            <div class="consent-journey-row">
+              <section class="consent-journey-copy" aria-labelledby="consent-solution">
+                <h4 id="consent-solution">The solution</h4>
+                <p>I was asked to design one consent system for the website, app and in-person events. It recorded every permission separately. If someone withdrew a permission, staff could find and remove the recording or information covered by it.</p>
+              </section>
+              <section class="consent-journey-copy" aria-labelledby="consent-intent">
+                <h4 id="consent-intent">The design intent</h4>
+                <p>I turned each permission into a separate card. After someone made a choice, the next card moved into the same position. They could work through the form one decision at a time without moving their hand.</p>
+              </section>
+            </div>
+          </div>
+
+          <section class="consent-showcase" id="consent-demo" aria-labelledby="consent-demo-title">
+            <header class="consent-showcase-header">
+              <div class="consent-intro consent-journey-copy">
+                <h4 id="consent-demo-title">Try the 2023 consent flow</h4>
+                <p>Use the controls to open the same form from an email in Safari or from the event tablet. Review each permission, then sign.</p>
+              </div>
+            </header>
+
+            <div class="consent-stage" data-consent-demo data-mode="portrait">
+              <div class="consent-prototype-controls">
+                <div class="consent-route-switch" role="group" aria-label="How the form was opened">
+                  <button type="button" data-route="email" aria-pressed="true">Emailed invitation</button>
+                  <button type="button" data-route="tablet" aria-pressed="false">Event tablet</button>
+                </div>
+                <div class="consent-orientation" role="group" aria-label="Tablet orientation">
+                  <button type="button" data-orientation="portrait" aria-pressed="true">Portrait</button>
+                  <button type="button" data-orientation="landscape" aria-pressed="false">Landscape</button>
+                </div>
+              </div>
+              <div class="consent-tablet">
+                <div class="consent-tablet-display" data-tablet-display>
+                  <div class="consent-browser-chrome" data-browser-chrome aria-hidden="true">
+                    <div class="consent-browser-nav"><span class="consent-browser-sidebar"></span><span class="consent-browser-back"></span><span class="consent-browser-forward"></span></div>
+                    <div class="consent-browser-address"><span class="consent-browser-lock"></span>voice-global.org</div>
+                    <div class="consent-browser-tools"><span class="consent-browser-share"></span><span class="consent-browser-tabs"></span></div>
+                  </div>
+                  <div class="consent-tablet-head">
+                    <div class="consent-brands" aria-label="Voice and NICA">
+                      <img src="assets/consent/voice-logo.svg" alt="Voice" width="110" height="35">
+                      <img src="assets/consent/nica-logo.svg" alt="National Innovation Centre for Ageing" width="198" height="35">
+                    </div>
+                    <button class="consent-staff-button" type="button" data-staff-toggle aria-controls="consent-staff" aria-expanded="false" hidden>Staff sign in</button>
+                  </div>
+
+                  <div class="consent-tablet-body">
+                    <div class="consent-scroll" data-consent-scroll role="region" aria-label="Tablet screen" tabindex="0">
+                      <div class="consent-screen" data-screen="form">
+                        <div class="consent-overview">
+                          <p class="consent-workshop-title">Community Design Workshop</p>
+                          <h5 tabindex="-1">Hi Alex,</h5>
+                          <p>Thank you for taking part. Read each statement, choose how the team may use your contribution, then sign the form.</p>
+                          <details>
+                            <summary>Where would my recording be stored and shared?</summary>
+                            <p>The workshop team would store the recording and only share it for the uses you choose below.</p>
+                          </details>
+                          <details>
+                            <summary>What does the workshop involve?</summary>
+                            <p>You’ll talk with a facilitator and share your ideas about designing for later life. Every permission below is optional.</p>
+                          </details>
+                        </div>
+
+                        <div class="consent-list" aria-label="Optional permissions">
+                          <section class="consent-card" data-consent-card data-decision="unanswered">
+                            <div class="consent-card-copy">
+                              <h6>Use within the organisation</h6>
+                              <p>I give permission for recordings of my image or voice to be used within the organisation.</p>
+                            </div>
+                            <div class="consent-card-art" aria-hidden="true"><img src="assets/consent/workshop-illustration.png" alt="" width="999" height="979"></div>
+                            <button class="consent-check" type="button" role="checkbox" aria-checked="false" aria-label="Allow use within the organisation" data-allow></button>
+                          </section>
+                          <section class="consent-card" data-consent-card data-decision="unanswered">
+                            <div class="consent-card-copy">
+                              <h6>Social media and the project website</h6>
+                              <p>I give permission for recordings of my image or voice to be shared on LinkedIn, Facebook or the project website.</p>
+                            </div>
+                            <div class="consent-card-art" aria-hidden="true"><img src="assets/consent/workshop-illustration.png" alt="" width="999" height="979"></div>
+                            <button class="consent-check" type="button" role="checkbox" aria-checked="false" aria-label="Allow social media and project website use" data-allow></button>
+                          </section>
+                          <section class="consent-card" data-consent-card data-decision="unanswered">
+                            <div class="consent-card-copy">
+                              <h6>Presentations and reports</h6>
+                              <p>I give permission for recordings of my image or voice to be used in presentations, reports and other public project materials.</p>
+                            </div>
+                            <div class="consent-card-art" aria-hidden="true"><img src="assets/consent/workshop-illustration.png" alt="" width="999" height="979"></div>
+                            <button class="consent-check" type="button" role="checkbox" aria-checked="false" aria-label="Allow presentations and reports" data-allow></button>
+                          </section>
+                          <section class="consent-card" data-consent-card data-decision="unanswered">
+                            <div class="consent-card-copy">
+                              <h6>Transcription</h6>
+                              <p>I give permission for the workshop team to transcribe my recorded contribution.</p>
+                            </div>
+                            <div class="consent-card-art" aria-hidden="true"><img src="assets/consent/workshop-illustration.png" alt="" width="999" height="979"></div>
+                            <button class="consent-check" type="button" role="checkbox" aria-checked="false" aria-label="Allow transcription" data-allow></button>
+                          </section>
+                        </div>
+
+                        <button class="consent-sign-trigger" type="button" data-open-signature aria-haspopup="dialog" aria-controls="consent-signing">
+                          <span class="consent-sign-ribbon" aria-hidden="true"><img src="assets/consent/adobe-mark.png" alt="" width="30" height="30"><span>Sign</span></span>
+                          <span class="consent-sign-line"><span>Click here to sign</span><span>Signature</span></span>
+                        </button>
+                        <div class="consent-scroll-spacer" aria-hidden="true"></div>
+                      </div>
+
+                      <div class="consent-screen consent-receipt" data-screen="receipt" hidden>
+                        <div class="consent-receipt-intro">
+                          <h5 tabindex="-1">Consent complete</h5>
+                          <div data-invitation-receipt>
+                            <p>We sent a PDF copy to <strong>alex.morgan@example.com</strong>.</p>
+                            <div class="consent-actions">
+                              <a class="consent-secondary" data-preview-pdf target="_blank" rel="noopener">Open PDF</a>
+                              <a class="consent-secondary" data-download-pdf download="voice-consent-record.pdf">Download PDF</a>
+                            </div>
+                          </div>
+                          <div data-event-receipt hidden>
+                            <p>Your consent record is ready.</p>
+                            <details class="consent-email-options">
+                              <summary class="consent-secondary">Send to your email</summary>
+                              <form data-email-form autocomplete="off">
+                                <fieldset>
+                                  <legend>Choose an email address</legend>
+                                  <label><input type="radio" name="consent-email-destination" value="current" checked> <span>Use my current email <strong>alex.morgan@example.com</strong></span></label>
+                                  <label><input type="radio" name="consent-email-destination" value="other"> <span>Use a different email address</span></label>
+                                </fieldset>
+                                <div class="consent-email-address" data-email-alternate hidden>
+                                  <label for="consent-demo-email">Email address</label>
+                                  <input id="consent-demo-email" type="email" placeholder="name@example.com" required disabled spellcheck="false">
+                                </div>
+                                <button class="consent-secondary" type="submit">Send email</button>
+                                <p class="consent-note" data-email-status role="status"></p>
+                              </form>
+                            </details>
+                          </div>
+                        </div>
+                        <div class="consent-pdf-well">
+                          <div class="consent-pdf-preview" aria-label="Consent record preview" data-receipt-pages></div>
+                        </div>
+                      </div>
+
+                      <div class="consent-screen" id="consent-staff" data-screen="staff" hidden>
+                        <p class="consent-kicker">Staff view · Sample workshop</p>
+                        <h5 tabindex="-1">Check consent status</h5>
+                        <p>Staff can see who has completed the form and who still needs to sign.</p>
+                        <ul class="consent-staff-list" aria-label="Sample participant statuses">
+                          <li><strong>Alex Morgan</strong><span class="consent-status" data-staff-current data-status="pending">Awaiting consent</span></li>
+                          <li><strong>Sam Taylor</strong><span class="consent-status" data-status="complete">Complete</span></li>
+                          <li><strong>Riley Chen</strong><span class="consent-status" data-status="pending">Awaiting consent</span></li>
+                        </ul>
+                        <div class="consent-actions">
+                          <button class="consent-secondary" type="button" data-staff-back>Back to participant view</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="consent-sign-overlay" data-sign-overlay hidden>
+                  <section class="consent-signing" data-signing id="consent-signing" role="dialog" aria-labelledby="consent-signing-title">
+                    <div class="consent-sign-heading">
+                      <h6 id="consent-signing-title" tabindex="-1">Signature</h6>
+                      <button class="consent-secondary" type="button" data-close-signature>Close</button>
+                    </div>
+                    <canvas class="consent-signature" data-signature-canvas aria-label="Draw your signature"></canvas>
+                    <div class="consent-signature-footer">
+                      <span class="consent-sign-ribbon" aria-hidden="true"><img src="assets/consent/adobe-mark.png" alt="" width="30" height="30"><span>Sign</span></span>
+                      <div class="consent-actions">
+                        <button class="consent-secondary" type="button" data-signature-clear disabled>Clear</button>
+                        <button class="consent-primary" type="button" data-submit disabled>Submit</button>
+                      </div>
+                    </div>
+                  </section>
+                </div>
+              </div>
+
+              <button class="consent-secondary consent-sample-signature" type="button" data-signature-sample aria-controls="consent-signing" hidden>Play sample signature</button>
+              <div class="consent-stage-footer">
+                <p data-stage-note role="status" aria-live="polite">Choose a permission. The next card will move into the same position.</p>
+                <button type="button" class="consent-reset" data-reset>Restart demo</button>
+              </div>
+            </div>
+            <p class="consent-credits consent-fine-print">The Voice logo belongs to NICA. The Adobe Sign name and logo are Adobe trademarks. The signature, staff sign-in and email delivery are simulated.</p>
+            <noscript><p>The interactive walkthrough requires JavaScript.</p></noscript>
+          </section>
+
+          <section class="consent-journey-row" aria-labelledby="consent-staff-design">
+            <div class="consent-journey-copy">
+              <h4 id="consent-staff-design">Staff consent tracking and reminders</h4>
+              <p>I also designed consent tracking for the Voice® back office. Staff could see completed, declined and pending consent in one list. They could select anyone still waiting and send them a reminder.</p>
+            </div>
+            <figure>
+              <div class="consent-staff-screenshot-image">
+                <img src="assets/consent/staff-consent-tracking.png" width="3316" height="2294" alt="Voice staff dashboard with participant consent statuses and an option to send reminders to selected members." loading="lazy" decoding="async">
+              </div>
+              <button class="consent-screenshot-action consent-screenshot-expand" type="button" data-expand-consent-screenshot aria-haspopup="dialog" aria-controls="staff-screenshot-dialog" hidden>Expand screenshot</button>
+              <figcaption class="consent-fine-print" id="staff-screenshot-caption">All names and email addresses in this screenshot are fictional.</figcaption>
+            </figure>
+          </section>
+
+          <dialog class="consent-screenshot-dialog" id="original-consent-screenshot-dialog" aria-labelledby="original-consent-screenshot-title">
+            <header class="consent-screenshot-toolbar">
+              <h4 id="original-consent-screenshot-title">Original Voice website consent page</h4>
+              <div>
+                <button class="consent-screenshot-action" type="button" data-consent-screenshot-zoom>Zoom in</button>
+                <form method="dialog"><button class="consent-screenshot-action" autofocus>Close</button></form>
+              </div>
+            </header>
+            <div class="consent-screenshot-viewport" role="region" aria-label="Screenshot preview" tabindex="0">
+              <img src="assets/consent/original-voice-consent.png" width="3680" height="3054" alt="The original Voice website consent page shows an event on the left and one consent form on the right, with sections for collected data, recipients and storage." loading="lazy" decoding="async">
+            </div>
+          </dialog>
+
+          <dialog class="consent-screenshot-dialog" id="staff-screenshot-dialog" aria-labelledby="staff-screenshot-title" aria-describedby="staff-screenshot-note">
+            <header class="consent-screenshot-toolbar">
+              <h4 id="staff-screenshot-title">Staff consent dashboard</h4>
+              <div>
+                <button class="consent-screenshot-action" type="button" data-consent-screenshot-zoom>Zoom in</button>
+                <form method="dialog"><button class="consent-screenshot-action" autofocus>Close</button></form>
+              </div>
+            </header>
+            <div class="consent-screenshot-viewport" role="region" aria-label="Screenshot preview" tabindex="0">
+              <div class="consent-staff-screenshot-image">
+                <img src="assets/consent/staff-consent-tracking.png" width="3316" height="2294" alt="Voice staff dashboard with participant consent statuses and an option to send reminders to selected members." loading="lazy" decoding="async">
+              </div>
+            </div>
+            <p class="consent-fine-print" id="staff-screenshot-note"></p>
+          </dialog>
+        </article>
+        <article class="project case-study" id="voice-kiosk" aria-labelledby="voice-kiosk-title" tabindex="-1">
+          <h3 id="voice-kiosk-title">Voice<sup class="registered-mark">®</sup> Kiosk</h3>
+          <div class="project-copy">
+            <p class="project-lead">Self-service check-in and badge printing for Voice events.</p>
+          </div>
+
+          <div class="consent-journey">
+            <section class="consent-journey-row kiosk-problem-row" aria-labelledby="kiosk-problem">
+              <div class="consent-journey-copy kiosk-problem-heading">
+                <h4 id="kiosk-problem">The problem</h4>
+              </div>
+              <p>I was asked to make check-in easier at The Catalyst. Staff printed every badge before the event, then searched for the right one as each person arrived. They also checked which event the person was attending, whether consent was complete and whether they had agreed to photography.</p>
+              <p>Some Voice events had more than 100 people and several breakout rooms. Two events could run at the same time in nearby rooms, so a check-in mistake could send someone to the wrong place.</p>
+            </section>
+
+            <div class="consent-journey-row">
+              <section class="consent-journey-copy" aria-labelledby="kiosk-solution">
+                <h4 id="kiosk-solution">The solution</h4>
+                <p>I designed a self-service kiosk. It finds the booking, confirms the event and room, checks consent, then prints the badge. The badge colour and label show whether photography is permitted.</p>
+              </section>
+              <section class="consent-journey-copy" aria-labelledby="kiosk-intent">
+                <h4 id="kiosk-intent">The design intent</h4>
+                <p>I wanted to remove routine admin from the front desk without leaving anyone stuck.</p>
+                <ul class="kiosk-intent-list">
+                  <li>Members can scan the QR code in their email. If the kiosk cannot read it, they can enter the six-digit code instead.</li>
+                  <li>If consent is incomplete, they can finish it at the kiosk. Photography remains optional.</li>
+                  <li>Privacy notices open over the form and close without losing the member’s selections.</li>
+                </ul>
+              </section>
+            </div>
+          </div>
+
+          <section class="kiosk-demo" id="voice-kiosk-demo" data-kiosk-demo aria-labelledby="kiosk-demo-title" hidden>
+            <div class="consent-journey-copy">
+              <h4 id="kiosk-demo-title">Try the 2024 kiosk flow</h4>
+              <p>Enter a six-digit code on the kiosk, or use the controls beside it to scan the sample QR code or play either sample code.</p>
+              <p class="kiosk-scale-note" data-kiosk-scale-note hidden>This prototype was designed for desktop. The full layout is scaled to fit this screen.</p>
+            </div>
+            <div class="kiosk-demo-stage" data-kiosk-demo-stage>
+            <div class="kiosk-device">
+              <div class="kiosk-display">
+                <section class="kiosk-screen" data-kiosk-screen="idle" aria-labelledby="kiosk-idle-title">
+                  <div class="kiosk-hero kiosk-hero--idle kiosk-carousel" data-kiosk-carousel role="group" aria-label="Upcoming workshops">
+                    <div class="kiosk-carousel-slide" data-kiosk-slide>
+                      <img class="kiosk-hero-image" src="assets/kiosk/idle-leaves-original.jpg" alt="">
+                      <div data-kiosk-event></div>
+                    </div>
+                    <div class="kiosk-carousel-slide" data-kiosk-slide hidden>
+                      <img class="kiosk-hero-image" src="assets/kiosk/idle-mountains-original.jpg" alt="">
+                      <div class="kiosk-event">
+                        <p class="kiosk-organiser">National Innovation Centre for Ageing</p>
+                        <p class="kiosk-event-title">Planning accessible outdoor routes</p>
+                        <p class="kiosk-event-meta"><span>10:30–11:30 am</span><span>Floor 3, Room 3.15</span></p>
+                      </div>
+                    </div>
+                    <div class="kiosk-carousel-slide" data-kiosk-slide hidden>
+                      <img class="kiosk-hero-image" src="assets/kiosk/idle-lakeside-original.jpg" alt="">
+                      <div class="kiosk-event">
+                        <p class="kiosk-organiser">National Innovation Centre for Ageing</p>
+                        <p class="kiosk-event-title">Finding calm by the water</p>
+                        <p class="kiosk-event-meta"><span>1:00–2:00 pm</span><span>Floor 3, Room 3.15</span></p>
+                      </div>
+                    </div>
+                    <div class="kiosk-dots" role="group" aria-label="Choose a workshop">
+                      <button type="button" data-kiosk-slide-index="0" aria-current="true" aria-label="Show first workshop"></button>
+                      <button type="button" data-kiosk-slide-index="1" aria-label="Show second workshop"></button>
+                      <button type="button" data-kiosk-slide-index="2" aria-label="Show third workshop"></button>
+                    </div>
+                    <button class="kiosk-carousel-toggle" type="button" data-kiosk-action="toggle-carousel" aria-label="Pause carousel"></button>
+                    <time class="kiosk-clock" data-kiosk-clock></time>
+                  </div>
+                  <div class="kiosk-panel">
+                    <h5 class="kiosk-heading" id="kiosk-idle-title" tabindex="-1">Check in to your event</h5>
+                    <p class="kiosk-detail">Open your confirmation email. You can scan its QR code or enter the six-digit check-in code.</p>
+                    <div class="kiosk-actions">
+                      <button class="kiosk-button" type="button" data-kiosk-action="enter-code">Check in</button>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="kiosk-screen" data-kiosk-screen="code" aria-labelledby="kiosk-code-title" hidden>
+                  <div class="kiosk-hero kiosk-hero--scanner">
+                    <img class="kiosk-hero-image" src="assets/kiosk/scanner.jpg" alt="A phone held up to the kiosk’s QR scanner.">
+                    <button class="kiosk-exit" type="button" data-kiosk-action="reset" aria-label="Cancel check-in"></button>
+                  </div>
+                  <div class="kiosk-panel">
+                    <h5 class="kiosk-heading" id="kiosk-code-title" tabindex="-1">Scan or enter your code</h5>
+                    <div class="kiosk-code-layout">
+                      <div class="kiosk-code-entry">
+                        <div class="kiosk-code-field">
+                          <input class="kiosk-code-input" type="text" inputmode="numeric" autocomplete="off" aria-label="Six-digit check-in code" aria-describedby="kiosk-code-help" data-kiosk-code>
+                          <div class="kiosk-code-cells" aria-hidden="true">
+                            <span class="kiosk-digit"></span><span class="kiosk-digit"></span><span class="kiosk-digit"></span>
+                            <span class="kiosk-code-separator">–</span>
+                            <span class="kiosk-digit"></span><span class="kiosk-digit"></span><span class="kiosk-digit"></span>
+                          </div>
+                        </div>
+                        <p class="kiosk-code-help" id="kiosk-code-help">If the kiosk cannot read the QR code, enter the six-digit code from your email.</p>
+                      </div>
+                      <div class="kiosk-keypad" role="group" aria-label="Check-in keypad">
+                        <button type="button" data-kiosk-digit="1">1</button>
+                        <button type="button" data-kiosk-digit="2">2</button>
+                        <button type="button" data-kiosk-digit="3">3</button>
+                        <button type="button" data-kiosk-digit="4">4</button>
+                        <button type="button" data-kiosk-digit="5">5</button>
+                        <button type="button" data-kiosk-digit="6">6</button>
+                        <button type="button" data-kiosk-digit="7">7</button>
+                        <button type="button" data-kiosk-digit="8">8</button>
+                        <button type="button" data-kiosk-digit="9">9</button>
+                        <button class="kiosk-key-zero" type="button" data-kiosk-digit="0">0</button>
+                        <button type="button" data-kiosk-action="backspace" aria-label="Delete last digit">⌫</button>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="kiosk-screen" data-kiosk-screen="event" aria-labelledby="kiosk-event-title" hidden>
+                  <div class="kiosk-hero kiosk-hero--workshop">
+                    <img class="kiosk-hero-image" src="assets/kiosk/workshop-original.jpg" alt="">
+                    <div data-kiosk-event></div>
+                    <button class="kiosk-exit kiosk-exit--light" type="button" data-kiosk-action="reset" aria-label="Cancel check-in"></button>
+                  </div>
+                  <div class="kiosk-panel">
+                    <h5 class="kiosk-heading" id="kiosk-event-title" tabindex="-1">Is this your event?</h5>
+                    <p class="kiosk-detail">Check the event, time and room. If anything is wrong, choose No and try again.</p>
+                    <div class="kiosk-actions">
+                      <button class="kiosk-button kiosk-button--secondary" type="button" data-kiosk-action="enter-code">No</button>
+                      <button class="kiosk-button" type="button" data-kiosk-action="confirm-event">Yes</button>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="kiosk-screen" data-kiosk-screen="review" aria-labelledby="kiosk-review-title" hidden>
+                  <div class="kiosk-hero kiosk-hero--idle kiosk-hero--compact">
+                    <img class="kiosk-hero-image" src="assets/kiosk/idle-leaves-original.jpg" alt="">
+                    <div data-kiosk-event></div>
+                    <button class="kiosk-exit kiosk-exit--light" type="button" data-kiosk-action="reset" aria-label="End check-in"></button>
+                  </div>
+                  <div class="kiosk-panel">
+                    <h5 class="kiosk-heading kiosk-heading--welcome" id="kiosk-review-title" tabindex="-1">Welcome,<br>John</h5>
+                    <p class="kiosk-detail" data-kiosk-review-intro>You are checked in and your consent is complete.</p>
+                    <div class="kiosk-permissions" data-review-received>
+                      <div class="kiosk-permission">
+                        <span class="kiosk-permission-icon kiosk-permission-icon--speech" aria-hidden="true"></span>
+                        <div class="kiosk-permission-copy">
+                          <strong>Required</strong>
+                          <span>Consent to take part in the workshop</span>
+                          <p>You agreed to take part in this workshop.</p>
+                        </div>
+                        <span class="kiosk-permission-status" role="img" aria-label="Consent given">✓</span>
+                      </div>
+                      <div class="kiosk-permission">
+                        <span class="kiosk-permission-icon kiosk-permission-icon--camera" aria-hidden="true"></span>
+                        <div class="kiosk-permission-copy">
+                          <strong>Optional</strong>
+                          <span>Photography for event materials</span>
+                          <p data-kiosk-photo-summary>You agreed to be photographed for public event materials.</p>
+                        </div>
+                        <span class="kiosk-permission-status" data-kiosk-photo-status role="img" aria-label="Consent given">✓</span>
+                      </div>
+                    </div>
+                    <div class="kiosk-review-pending" data-review-pending hidden>
+                      <div class="kiosk-review-ghost kiosk-permissions" aria-hidden="true"></div>
+                      <div class="kiosk-permission kiosk-permission--notice">
+                        <span class="kiosk-permission-icon kiosk-permission-icon--speech" aria-hidden="true"></span>
+                        <div class="kiosk-permission-copy">
+                          <strong>Required</strong>
+                          <span>Consent is still required. Choose Continue to complete it.</span>
+                        </div>
+                        <span class="kiosk-permission-status" aria-hidden="true">?</span>
+                      </div>
+                    </div>
+                    <div class="kiosk-actions">
+                      <button class="kiosk-button" type="button" data-kiosk-action="continue-review">Continue</button>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="kiosk-screen" data-kiosk-screen="consent" aria-labelledby="kiosk-consent-title" hidden>
+                  <div class="kiosk-hero kiosk-hero--workshop kiosk-hero--compact">
+                    <img class="kiosk-hero-image" src="assets/kiosk/workshop-original.jpg" alt="">
+                    <div data-kiosk-event></div>
+                    <button class="kiosk-exit kiosk-exit--light" type="button" data-kiosk-action="reset" aria-label="Cancel check-in"></button>
+                  </div>
+                  <div class="kiosk-scroll" role="region" aria-label="Workshop consent document" tabindex="0">
+                    <div class="kiosk-panel">
+                      <h5 class="kiosk-heading kiosk-heading--welcome" id="kiosk-consent-title" tabindex="-1">Welcome,<br>John</h5>
+                      <p class="kiosk-detail">Read the workshop details, then choose your consent options.</p>
+                      <div class="kiosk-consent-copy">
+                        <h6>Purpose of the workshop</h6>
+                        <p>This workshop asks what makes community spaces feel welcoming and easier to use as people age.</p>
+                        <h6>Consent</h6>
+                        <p>Taking part is your choice. You can leave at any time or ask a facilitator for help. Confirm below if you want to take part.</p>
+                        <h6>Location</h6>
+                        <p>The workshop takes place at The Catalyst, on floor 3 in room 3.15.</p>
+                        <h6>Privacy notices</h6>
+                        <p>Each notice opens here. Close it to return to this form.</p>
+                        <ul class="kiosk-policy-links">
+                          <li><button type="button" data-kiosk-policy="macquarie" aria-haspopup="dialog">Macquarie University Privacy Policy</button></li>
+                          <li><button type="button" data-kiosk-policy="harbourfield" aria-haspopup="dialog">Harbourfield Studio Privacy Notice</button></li>
+                          <li><button type="button" data-kiosk-policy="merewick" aria-haspopup="dialog">Merewick Event Services Privacy Notice</button></li>
+                        </ul>
+                        <h6>How images may be used</h6>
+                        <p>If you give photography permission, workshop images may appear in publications, presentations, websites or social media. This choice is optional.</p>
+                        <h6>Keeping workshop information private</h6>
+                        <p>Please do not share private workshop material outside the session. Ask a facilitator if you are unsure what can be shared.</p>
+                      </div>
+                      <div class="kiosk-permissions">
+                        <label class="kiosk-permission">
+                          <span class="kiosk-permission-icon kiosk-permission-icon--speech" aria-hidden="true"></span>
+                          <span class="kiosk-permission-copy">
+                            <strong>Required</strong>
+                            <span>Consent to take part in the workshop</span>
+                            <small>I have read the workshop information and agree to take part.</small>
+                          </span>
+                          <input class="kiosk-checkbox" type="checkbox" data-kiosk-required required>
+                        </label>
+                        <label class="kiosk-permission">
+                          <span class="kiosk-permission-icon kiosk-permission-icon--camera" aria-hidden="true"></span>
+                          <span class="kiosk-permission-copy">
+                            <strong>Optional</strong>
+                            <span>Photography for event materials</span>
+                            <small>I agree to appear in event photographs that may be shared publicly.</small>
+                          </span>
+                          <input class="kiosk-checkbox" type="checkbox" data-kiosk-photography>
+                        </label>
+                      </div>
+                      <div class="kiosk-actions">
+                        <button class="kiosk-button" type="button" data-kiosk-action="submit-consent" disabled>Continue</button>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="kiosk-screen" data-kiosk-screen="thanks" aria-labelledby="kiosk-thanks-title" hidden>
+                  <div class="kiosk-hero kiosk-hero--workshop kiosk-hero--compact">
+                    <img class="kiosk-hero-image" src="assets/kiosk/workshop-original.jpg" alt="">
+                    <div data-kiosk-event></div>
+                    <button class="kiosk-exit kiosk-exit--light" type="button" data-kiosk-action="reset" aria-label="End check-in"></button>
+                  </div>
+                  <div class="kiosk-panel kiosk-panel--centred">
+                    <img class="kiosk-participant" src="assets/kiosk/participant.jpg" alt="">
+                    <span class="kiosk-success-mark" aria-hidden="true">✓</span>
+                    <h5 class="kiosk-heading" id="kiosk-thanks-title" tabindex="-1">Consent complete</h5>
+                    <p class="kiosk-detail">Your choices have been saved. Continue to review them and print your badge.</p>
+                    <div class="kiosk-actions">
+                      <button class="kiosk-button" type="button" data-kiosk-action="review-consent">Continue</button>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="kiosk-screen" data-kiosk-screen="invalid" aria-labelledby="kiosk-invalid-title" hidden>
+                  <button class="kiosk-exit" type="button" data-kiosk-action="reset" aria-label="Cancel check-in"></button>
+                  <div class="kiosk-panel">
+                    <div>
+                      <h5 class="kiosk-heading kiosk-heading--welcome" id="kiosk-invalid-title" tabindex="-1">We could not find that code</h5>
+                      <p class="kiosk-detail">Check the six-digit code in your confirmation email, then try again.</p>
+                    </div>
+                    <div class="kiosk-actions">
+                      <button class="kiosk-button kiosk-button--dark" type="button" data-kiosk-action="enter-code">Try again</button>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="kiosk-screen" data-kiosk-screen="printing" aria-labelledby="kiosk-print-title" hidden>
+                  <div class="kiosk-hero kiosk-hero--printer">
+                    <img class="kiosk-hero-image" src="assets/kiosk/printer.jpg" alt="The orange badge slot on the front of the kiosk.">
+                    <div class="kiosk-tag-feed" data-kiosk-tag hidden>
+                      <div class="kiosk-tag">
+                        <div class="kiosk-tag-artwork">
+                          <div class="kiosk-tag-banner">Alderbank Sessions</div>
+                          <div class="kiosk-tag-body">
+                            <strong class="kiosk-tag-name">John Smith</strong>
+                            <span data-kiosk-tag-workshop></span>
+                            <span class="kiosk-tag-photography" data-kiosk-tag-photo>No photography</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <button class="kiosk-exit" type="button" data-kiosk-action="reset" aria-label="End check-in"></button>
+                  </div>
+                  <div class="kiosk-panel">
+                    <h5 class="kiosk-heading" id="kiosk-print-title" tabindex="-1">Printing your badge</h5>
+                    <p class="kiosk-detail" data-kiosk-print-status role="status">The badge is moving through the printer.</p>
+                    <span class="kiosk-spinner" data-kiosk-spinner aria-hidden="true"></span>
+                    <div class="kiosk-actions">
+                      <button class="kiosk-button" type="button" data-kiosk-action="reset" data-kiosk-next disabled>Next participant</button>
+                      <button class="kiosk-button kiosk-button--secondary" type="button" data-kiosk-action="print" disabled>Reprint</button>
+                    </div>
+                  </div>
+                </section>
+
+                <div class="kiosk-policy-overlay" data-kiosk-policy-overlay hidden>
+                  <div class="kiosk-policy" role="dialog" aria-labelledby="kiosk-policy-title">
+                    <div class="kiosk-policy-header">
+                      <h5 class="kiosk-policy-title" id="kiosk-policy-title" tabindex="-1"></h5>
+                      <button class="kiosk-exit" type="button" data-kiosk-action="close-policy" aria-label="Close privacy policy"></button>
+                    </div>
+                    <div class="kiosk-policy-body" data-kiosk-policy-body tabindex="0" role="region" aria-label="Privacy policy excerpt"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="kiosk-tools" role="group" aria-label="Kiosk demo controls">
+              <button class="kiosk-scan-sample" type="button" data-kiosk-action="scan">Scan sample QR code</button>
+              <div class="kiosk-sample-codes" role="group" aria-label="Play a sample check-in code">
+                <button class="kiosk-sample-code" type="button" data-kiosk-sample="173254" aria-label="Play code 173 254, consent received"><kbd>173 254</kbd><span>Consent received</span></button>
+                <button class="kiosk-sample-code" type="button" data-kiosk-sample="173255" aria-label="Play code 173 255, consent incomplete"><kbd>173 255</kbd><span>Consent incomplete</span></button>
+              </div>
+              <button class="consent-reset" type="button" data-kiosk-action="reset">Restart demo</button>
+            </div>
+            <p class="consent-fine-print kiosk-credits">The workshop, participant and check-in codes are fictional. QR scanning and badge printing are simulated.</p>
+            </div>
+
+            <template data-kiosk-event-details>
+              <div class="kiosk-event">
+                <p class="kiosk-organiser">National Innovation Centre for Ageing</p>
+                <p class="kiosk-event-title">Designing welcoming community spaces</p>
+                <p class="kiosk-event-meta"><span>09:00–10:00 am</span><span>Floor 3, Room 3.15</span></p>
+              </div>
+            </template>
+            <template data-kiosk-policy-copy="macquarie" data-title="Macquarie University Privacy Policy">
+              <p>This is a short reference summary of Macquarie University’s public Privacy Policy.</p>
+              <h6>Using information</h6>
+              <p>The policy explains how the university collects, uses and shares personal and health information.</p>
+              <h6>Keeping information</h6>
+              <p>It also covers security, retention, archiving and disposal.</p>
+              <h6>Access and corrections</h6>
+              <p>People can ask to access or correct information held about them, subject to legal exceptions. Privacy complaints go to the university’s Privacy Officer.</p>
+              <p>Source <cite>Macquarie University Policy Central, Privacy Policy</cite>.</p>
+            </template>
+            <template data-kiosk-policy-copy="harbourfield" data-title="Harbourfield Studio Privacy Notice">
+              <p>Fictional privacy notice for the kiosk demo.</p>
+              <h6>Event photography</h6>
+              <p>Harbourfield Studio would photograph the workshop for project materials. The event team would tell the photographer who has given permission.</p>
+              <h6>Your choices</h6>
+              <p>Photography is optional. Attendees could ask a facilitator to change this choice or stop using an image in future materials.</p>
+              <h6>Who can see the images</h6>
+              <p>The photographer and event team would review the images. Only approved photographs would be used publicly.</p>
+            </template>
+            <template data-kiosk-policy-copy="merewick" data-title="Merewick Event Services Privacy Notice">
+              <p>Fictional privacy notice for the kiosk demo.</p>
+              <h6>Check-in details</h6>
+              <p>Merewick Event Services would use registration details to find the booking and record the attendee’s arrival.</p>
+              <h6>What appears on the badge</h6>
+              <p>The badge would show the attendee’s name, workshop and photography choice.</p>
+              <h6>Correcting details</h6>
+              <p>A facilitator could correct the badge or update the attendee’s photography choice.</p>
+            </template>
+          </section>
+          <noscript><p>The kiosk prototype requires JavaScript.</p></noscript>
+
+          <details class="kiosk-process" id="kiosk-process">
+            <summary class="kiosk-process-summary">Design process</summary>
+            <div class="kiosk-process-content">
+              <div class="consent-journey kiosk-case-study">
+                <div class="consent-journey-row kiosk-brief-roadmap">
+                  <section class="consent-journey-copy kiosk-case-notes" aria-labelledby="kiosk-brief">
+                    <h4 id="kiosk-brief">The brief</h4>
+                    <p>Make event check-in quicker for Voice members and easier for the team running it.</p>
+                    <p>I used Voice Digital Consent as the starting point, then added self-service check-in and badge printing.</p>
+                    <p>The brief also covered a future walk-in flow and the information facilitators needed during the event.</p>
+                  </section>
+                  <section class="consent-journey-copy kiosk-case-notes" aria-labelledby="kiosk-timeline">
+                    <h4 id="kiosk-timeline">From brief to prototype</h4>
+                    <ol class="kiosk-timeline" role="list">
+                      <li>
+                        <h5><time datetime="2024-04">April 2024</time></h5>
+                        <p>I mapped the first version. It recorded attendance in a spreadsheet, accepted a QR code or six-digit code and printed a badge. The idle screen showed upcoming events.</p>
+                      </li>
+                      <li>
+                        <h5><time datetime="2024-05">May 2024</time></h5>
+                        <p>By May, I had brought on-site consent, event check-in and badge printing into one arrival flow.</p>
+                      </li>
+                    </ol>
+                  </section>
+                </div>
+
+                <section class="consent-journey-row kiosk-case-full" aria-labelledby="kiosk-stories">
+                  <div class="consent-journey-copy">
+                    <h4 id="kiosk-stories">User stories</h4>
+                  </div>
+                  <ul class="kiosk-case-notes kiosk-user-stories" role="list">
+                    <li>
+                      <h5>A Voice member checks in</h5>
+                      <p>“I completed consent online. I want to check in with the code in my email and collect my badge.”</p>
+                    </li>
+                    <li>
+                      <h5>A facilitator checks attendance and consent</h5>
+                      <p>“I need one up-to-date list of arrivals, consent status and photography choices.”</p>
+                    </li>
+                    <li>
+                      <h5>A coordinator needs to track attendance and vouchers</h5>
+                      <p>“I need one record of who attended and whether their voucher was printed.”</p>
+                    </li>
+                    <li>
+                      <h5>A walk-in guest joins without an account</h5>
+                      <p>“I need to check in without an account, complete consent and print a badge.”</p>
+                    </li>
+                    <li>
+                      <h5>A co-facilitator checks in and gives consent</h5>
+                      <p>“I need to check myself in, confirm consent and print a badge before the workshop starts.”</p>
+                    </li>
+                  </ul>
+                </section>
+
+                <section class="consent-journey-row kiosk-case-full" aria-labelledby="kiosk-journey">
+                  <div class="consent-journey-copy">
+                    <h4 id="kiosk-journey">The user journey</h4>
+                    <p>From the confirmation email to the right room.</p>
+                  </div>
+                  <ol class="kiosk-case-notes kiosk-journey-steps" role="list">
+                    <li>
+                      <h5>Before arrival</h5>
+                      <p>The confirmation email includes a QR code and six-digit check-in code. Consent can be completed online.</p>
+                    </li>
+                    <li>
+                      <h5>At the kiosk</h5>
+                      <p>The member scans the QR code or enters the six-digit code, then checks the event and room.</p>
+                    </li>
+                    <li>
+                      <h5>Review consent</h5>
+                      <p>They review saved choices or complete any required consent.</p>
+                    </li>
+                    <li>
+                      <h5>Print the badge</h5>
+                      <p>The kiosk prints the badge, then resets for the next person.</p>
+                    </li>
+                  </ol>
+                </section>
+              </div>
+            </div>
+          </details>
+
+          <div class="consent-journey">
+            <section class="consent-journey-row kiosk-voucher-section" aria-labelledby="kiosk-voucher-title">
+              <div class="consent-journey-copy">
+                <h4 id="kiosk-voucher-title">The badge and detachable voucher</h4>
+                <p>I designed the badge as a single-sided adhesive label. If a workshop included a £25 thank-you voucher, the same strip could print the badge and voucher together.</p>
+              </div>
+              <div class="kiosk-case-notes">
+                <p>Staff normally handed out vouchers at the end, which made them hard to track. Printing the voucher at check-in gave each member a code they could redeem online for a £25 gift card.</p>
+              </div>
+              <figure class="kiosk-voucher-example">
+                <fieldset class="kiosk-voucher-options">
+                  <legend>Preview the photography choice</legend>
+                  <div>
+                    <label><input type="radio" name="kiosk-badge-photography" value="permitted" checked> Photography permitted</label>
+                    <label><input type="radio" name="kiosk-badge-photography" value="declined" id="kiosk-badge-photo-declined"> No photography</label>
+                  </div>
+                </fieldset>
+                <div class="kiosk-voucher-ticket">
+                  <div class="kiosk-voucher-part" role="group" aria-label="Name badge">
+                    <div class="kiosk-voucher-head">
+                      <p class="kiosk-voucher-mark">Alderbank Sessions</p>
+                      <div class="kiosk-voucher-event">
+                        <p class="kiosk-voucher-date">29 Nov</p>
+                        <p class="kiosk-voucher-workshop">Designing welcoming community spaces</p>
+                      </div>
+                    </div>
+                    <div class="kiosk-voucher-body kiosk-voucher-badge">
+                      <p class="kiosk-voucher-name">John Smith</p>
+                      <p class="kiosk-voucher-photo-status" aria-live="polite">
+                        <span class="kiosk-voucher-photo-permitted">Photography permitted</span>
+                        <span class="kiosk-voucher-photo-declined">No photography</span>
+                      </p>
+                    </div>
+                  </div>
+                  <div class="kiosk-voucher-part kiosk-voucher-stub" role="group" aria-label="Detachable workshop voucher">
+                    <div class="kiosk-voucher-head">
+                      <div class="kiosk-voucher-identity">
+                        <p class="kiosk-voucher-mark">Alderbank Sessions</p>
+                        <p class="kiosk-voucher-amount">£25</p>
+                      </div>
+                      <p class="kiosk-voucher-date">29 Nov</p>
+                    </div>
+                    <div class="kiosk-voucher-body kiosk-voucher-redeem">
+                      <div class="kiosk-voucher-instructions">
+                        <p class="kiosk-voucher-type">Redeem your voucher online</p>
+                        <ol class="kiosk-voucher-steps">
+                          <li>Scan the QR code or enter your code at <strong>alderbank.example<wbr>/redeem</strong>.</li>
+                          <li>Choose a participating retailer.</li>
+                          <li>Enter your email to receive your digital gift card.</li>
+                        </ol>
+                      </div>
+                      <div class="kiosk-voucher-reference">
+                        <img class="kiosk-voucher-qr" src="assets/kiosk/voucher-reference-qr.png" width="296" height="296" alt="QR code for the example redemption address" loading="lazy" decoding="async">
+                        <p>AB-025-014</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <figcaption>Single-sided badge and optional voucher. All details are fictional.</figcaption>
+              </figure>
+            </section>
+          </div>
+
+        </article>
+      </div>
+    </section>
+
+    <section class="platform" id="ageing-intelligence-platform" aria-labelledby="ageing-title" tabindex="-1">
+      <h2 id="ageing-title">Ageing Intelligence<sup class="registered-mark">®</sup></h2>
+      <section class="platform-introduction" aria-labelledby="ageing-intro-title">
+        <h3 id="ageing-intro-title">A brief introduction</h3>
+        <div class="project-copy">
+          <p>Much of my work on the Ageing Intelligence® platform was highly collaborative. I worked closely with our senior UX designer, Tom, and with Zhaolu, an excellent UX designer who was part of the NICA design team for a period.</p>
+          <p>Through late 2024 and early 2025, we explored how the platform could contribute to the growing longevity economy. At the centre of that work was a broad question: how could we create tools that help people improve their lived experience, while also turning those experiences into useful knowledge for businesses, public organisations and policymakers developing better products, services and policies for longer lives?</p>
+          <hr class="intro-divider">
+          <p>The core platform was difficult to separate into individual pieces of work. We worked together across everything from the overall purpose and user experience to individual interactions, mechanisms and parts of the data pipeline. Much of that work is also not something I can publicly show or reasonably describe as mine alone.</p>
+          <p>So the projects I’ve included here are slightly different.</p>
+          <p>These were more exploratory features that sat alongside the main platform: secondary tools, quality-of-life improvements and ideas that might have developed further. I was able to take much more ownership of their design, while still developing them with feedback from the wider team.</p>
+          <p>They also came from a different kind of design process from much of my work on Voice<sup class="registered-mark">®</sup>. We used design sprints, Crazy 8s and other rapid ideation exercises to explore possibilities quite freely. Rather than beginning with a tightly defined research brief, we often started with a simple question: <strong>could this be useful?</strong></p>
+          <p>I would take an idea, explore it for roughly a week, build enough of the experience to understand how it might work, share it with the team and then move on to the next direction.</p>
+          <p>Some of these concepts may never become part of the main platform, and I don’t know whether they will be developed further in the future. I’m showing them here because they capture an important part of how we worked: exploring possibilities around the core product, testing ideas quickly and seeing which ones were worth taking further.</p>
+        </div>
+      </section>
+      <div class="projects ageing-projects">
+        <article class="project case-study" id="validate-with-voice" aria-labelledby="validate-with-voice-title" tabindex="-1">
+          <h3 id="validate-with-voice-title">Validate with Voice<sup class="registered-mark">®</sup></h3>
+          <div class="consent-journey">
+            <div class="consent-journey-row">
+              <section class="consent-journey-copy" aria-labelledby="validate-overview">
+                <h4 id="validate-overview">A virtual workshop for early research</h4>
+                <p>Validate with Voice<sup class="registered-mark">®</sup> was an early concept for organisations that could not afford to recruit a large panel, or could not yet share confidential work in a workshop. We explored whether lessons from earlier Voice<sup class="registered-mark">®</sup> research could help those teams prepare for direct research with people.</p>
+                <p>The idea was to test a draft message or concept in a virtual workshop, then use the gaps and questions it exposed to plan a real focus group.</p>
+              </section>
+              <section class="consent-journey-copy" aria-labelledby="validate-design-intent">
+                <h4 id="validate-design-intent">A workshop kept in view</h4>
+                <p>I designed a dense desktop workspace for researchers who needed control over the setup. The outer panels defined the virtual participants and activities. The centre showed who was taking part and what they were being asked to do. Opening a profile or task revealed its details without losing the wider workshop.</p>
+              </section>
+            </div>
+            <section class="validate-demo" data-validate-demo aria-labelledby="validate-prototype" hidden>
+              <header class="vv-intro consent-journey-copy">
+                <h4 id="validate-prototype">Try the prototype</h4>
+                <p>Explore a fictional workshop about a community repair session. Open a participant or task to see its details, then run the workshop to see example results.</p>
+              </header>
+              <p class="vv-mobile-note" data-vv-mobile-note hidden>This prototype was designed for desktop. The full layout is scaled to fit this screen.</p>
+              <div class="vv-preview" data-vv-preview>
+              <div class="vv-workbench">
+                <header class="vv-topbar" data-vv-window>
+                  <div class="vv-breadcrumb" aria-label="Workshop location">
+                    <svg class="vv-home" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3zM9 20v-7h6v7"/></svg>
+                    <span class="vv-crumb-separator" aria-hidden="true">›</span><span>My Space</span><span class="vv-crumb-separator" aria-hidden="true">›</span><strong class="vv-current" aria-current="page">Virtual Workshop – 137</strong>
+                  </div>
+                  <ol class="vv-steps" aria-label="Workshop stages">
+                    <li data-vv-phase="participants" aria-current="step"><strong>Define Participants</strong><small>Set up the virtual group</small></li>
+                    <li data-vv-phase="workshop"><strong>Design Workshop</strong><small>Set a goal and choose tasks</small></li>
+                    <li data-vv-phase="simulation"><strong>Run Simulation</strong><small>Follow the workshop progress</small></li>
+                    <li data-vv-phase="results"><strong>Analyse Results</strong><small>Plan what to ask people</small></li>
+                  </ol>
+                </header>
+                <div class="vv-setup-screen" data-vv-setup-screen data-vv-window>
+                <div class="vv-grid">
+                  <section class="vv-pane vv-setup" aria-labelledby="vv-setup-title" tabindex="0">
+                    <header class="vv-pane-header">
+                      <h5 id="vv-setup-title">Virtual Participants</h5>
+                      <p>Decide whose situations you want the workshop to explore.</p>
+                    </header>
+                    <div class="vv-pane-body">
+                      <ol class="vv-checklist">
+                        <li><strong>Demographics</strong><small>Group size and location</small></li>
+                        <li><strong>Background</strong><small>Experience and everyday circumstances</small></li>
+                        <li><strong>Preferences</strong><small>Interests and reasons to take part</small></li>
+                      </ol>
+                      <section class="vv-section" aria-labelledby="vv-demographics">
+                        <h6 id="vv-demographics">Demographics</h6>
+                        <label class="vv-field">Group size
+                          <span class="vv-input-shell"><select data-vv-count>
+                            <option value="3">3 participants</option>
+                            <option value="4" selected>4 participants</option>
+                            <option value="6">6 participants</option>
+                            <option value="8">8 participants</option>
+                          </select></span>
+                        </label>
+                        <div class="vv-age-range" role="group" aria-label="Target age range">
+                          <label class="vv-field">Age from
+                            <span class="vv-input-shell"><input type="number" min="0" step="1" value="18" required data-vv-age-min aria-describedby="vv-age-error"></span>
+                          </label>
+                          <label class="vv-field">Age to
+                            <span class="vv-input-shell"><input type="number" min="0" step="1" value="75" required data-vv-age-max aria-describedby="vv-age-error"></span>
+                          </label>
+                        </div>
+                        <p class="vv-field-error" id="vv-age-error" data-vv-age-error hidden></p>
+                        <label class="vv-field">Workshop setting
+                          <span class="vv-input-shell"><select data-vv-region>
+                            <option>North East England</option>
+                            <option>United Kingdom</option>
+                          </select></span>
+                        </label>
+                      </section>
+                      <section class="vv-section" aria-labelledby="vv-background">
+                        <h6 id="vv-background">Background and preferences</h6>
+                        <p>Open a profile in the Participants panel to edit its background and what you want it to consider.</p>
+                      </section>
+                    </div>
+                  </section>
+                  <section class="vv-pane vv-overview" aria-labelledby="vv-participants-title" tabindex="0">
+                    <header class="vv-pane-header">
+                      <div class="vv-breadcrumb vv-pane-crumb"><span>Virtual Workshop – 137</span><span class="vv-crumb-separator" aria-hidden="true">›</span><strong class="vv-current">Participants</strong></div>
+                      <h5 id="vv-participants-title">Participants <span class="vv-count" data-vv-participant-count></span></h5>
+                      <p>Open a profile to see or edit a participant’s circumstances.</p>
+                    </header>
+                    <div class="vv-pane-body">
+                      <div class="vv-roster" data-vv-participants></div>
+                      <section class="vv-section" aria-labelledby="vv-participant-overview">
+                        <h6 id="vv-participant-overview">Participant Overview</h6>
+                        <dl class="vv-facts">
+                          <div><dt>Setting</dt><dd data-vv-region-summary>North East England</dd></div>
+                          <div><dt>Target age range</dt><dd data-vv-age-summary>18–75</dd></div>
+                          <div><dt>Group</dt><dd data-vv-roster-note>Fictional profiles</dd></div>
+                        </dl>
+                      </section>
+                      <section class="vv-section" aria-labelledby="vv-run-overview">
+                        <h6 id="vv-run-overview">Workshop Progress</h6>
+                        <p data-vv-overview-progress>Activities will appear here as the example runs.</p>
+                      </section>
+                    </div>
+                  </section>
+                  <section class="vv-pane vv-task-pane" aria-labelledby="vv-tasks-title" tabindex="0">
+                    <header class="vv-pane-header">
+                      <div class="vv-breadcrumb vv-pane-crumb"><span>Virtual Workshop – 137</span><span class="vv-crumb-separator" aria-hidden="true">›</span><strong class="vv-current">Tasks</strong></div>
+                      <h5 id="vv-tasks-title">Tasks <span class="vv-count" data-vv-task-count></span></h5>
+                      <p>Open a task to see the activities and participant instructions.</p>
+                    </header>
+                    <div class="vv-pane-body">
+                      <div class="vv-tasks" data-vv-tasks></div>
+                    </div>
+                  </section>
+                  <section class="vv-pane vv-workshop" aria-labelledby="vv-workshop-title" tabindex="0">
+                    <header class="vv-pane-header">
+                      <h5 id="vv-workshop-title">Workshop Setup</h5>
+                      <p>Set the objective, add activities and decide how they run.</p>
+                    </header>
+                    <div class="vv-pane-body">
+                      <ol class="vv-checklist">
+                        <li><strong>Workshop Objectives</strong><small>What you want to explore</small></li>
+                        <li><strong>Activity Selection</strong><small>What you want the group to do</small></li>
+                        <li><strong>Constraints and Dependencies</strong><small>How the activities fit together</small></li>
+                      </ol>
+                      <section class="vv-section" aria-labelledby="vv-goal-title">
+                        <h6 id="vv-goal-title">Workshop Objectives</h6>
+                        <label class="vv-field">Objective
+                          <span class="vv-input-shell"><select data-vv-objective>
+                            <option>Messaging</option>
+                            <option>Concept feedback</option>
+                          </select></span>
+                        </label>
+                        <label class="vv-field">Message or concept to explore
+                          <span class="vv-input-shell"><textarea data-vv-goal rows="3" maxlength="360" required aria-describedby="vv-goal-error">Bring something broken. Learn how to fix it.</textarea></span>
+                        </label>
+                        <p class="vv-field-error" id="vv-goal-error" data-vv-goal-error hidden>Enter a message or concept to explore.</p>
+                      </section>
+                      <section class="vv-section" aria-labelledby="vv-library-title">
+                        <h6 id="vv-library-title">Activity Selection</h6>
+                        <div class="vv-library" data-vv-activity-library></div>
+                      </section>
+                      <section class="vv-section" aria-labelledby="vv-constraints">
+                        <h6 id="vv-constraints">Constraints and Dependencies</h6>
+                        <label class="vv-field">Time per activity
+                          <span class="vv-input-shell"><select data-vv-time>
+                            <option value="5">5 minutes</option>
+                            <option value="10" selected>10 minutes</option>
+                            <option value="15">15 minutes</option>
+                          </select></span>
+                        </label>
+                        <label class="vv-checkbox"><input type="checkbox" data-vv-dependencies> Use each activity’s notes in the next</label>
+                      </section>
+                    </div>
+                  </section>
+                </div>
+                <footer class="vv-footer">
+                  <aside class="vv-notice" data-vv-notice aria-labelledby="vv-notice-title">
+                    <div class="vv-notice-head">
+                      <strong id="vv-notice-title" data-vv-notice-title>Workshop ready to run</strong>
+                      <button type="button" class="vv-notice-close" data-vv-notice-dismiss aria-label="Dismiss workshop notification">&times;</button>
+                    </div>
+                    <p data-vv-status role="status" tabindex="-1">The fictional workshop is ready to run.</p>
+                    <progress data-vv-progress aria-label="Simulation progress" max="100" value="0" hidden></progress>
+                    <div class="vv-notice-actions">
+                      <button type="button" class="vv-button" data-vv-notice-dismiss>Dismiss</button>
+                      <button type="button" class="vv-button" data-vv-notice-action>Review setup</button>
+                    </div>
+                  </aside>
+                  <div class="vv-run-panel">
+                    <ul class="vv-checks" aria-label="Workshop readiness">
+                      <li class="vv-check" data-vv-participants-ready data-state="ready"><span class="vv-check-icon" aria-hidden="true">✓</span><span>Virtual Participants</span><small>Ready</small></li>
+                      <li class="vv-check" data-vv-workshop-ready data-state="ready"><span class="vv-check-icon" aria-hidden="true">✓</span><span>Workshop Setup</span><small>Ready</small></li>
+                    </ul>
+                    <div class="vv-buttons">
+                      <button type="button" class="vv-button" data-vv-reset>Reset</button>
+                      <button type="button" class="vv-button vv-primary" data-vv-run>Run the Workshop</button>
+                    </div>
+                  </div>
+                </footer>
+                </div>
+                <section class="vv-results" data-vv-results data-vv-window aria-labelledby="vv-results-title" tabindex="0" hidden>
+                  <header class="vv-results-header">
+                    <h5 id="vv-results-title" data-vv-results-title tabindex="-1">Analyse Results</h5>
+                    <button type="button" class="vv-button" data-vv-back-to-workshop><span aria-hidden="true">&larr;</span> Back to workshop</button>
+                  </header>
+                  <div class="vv-results-content">
+                    <section class="vv-results-brief" aria-labelledby="vv-results-brief-title">
+                      <h6 id="vv-results-brief-title">Workshop brief</h6>
+                      <p data-vv-result-brief></p>
+                      <p class="vv-results-meta" data-vv-result-context></p>
+                      <p class="vv-results-meta" data-vv-result-flow></p>
+                    </section>
+                    <section class="vv-results-questions" aria-labelledby="vv-results-questions-title">
+                      <h6 id="vv-results-questions-title">Questions to take into a focus group</h6>
+                      <ul class="vv-results-list" data-vv-result-questions></ul>
+                    </section>
+                    <p class="vv-results-note">The prototype uses prepared example questions. A real focus group would help you find out how people interpret the invitation.</p>
+                  </div>
+                </section>
+                <div class="vv-overlay" data-vv-overlay hidden>
+                  <div class="vv-overlay-view" data-vv-overlay-view>
+                    <dialog class="vv-dialog" aria-labelledby="vv-dialog-title" data-vv-dialog>
+                      <header class="vv-dialog-header">
+                        <div>
+                          <div class="vv-breadcrumb vv-dialog-crumb" data-vv-dialog-crumb></div>
+                          <h5 class="vv-dialog-title" id="vv-dialog-title" data-vv-dialog-title></h5>
+                        </div>
+                        <button type="button" class="vv-close" aria-label="Close details" data-vv-dialog-close autofocus>&times;</button>
+                      </header>
+                      <div class="vv-dialog-body" data-vv-dialog-content></div>
+                      <footer class="vv-dialog-footer" data-vv-dialog-actions></footer>
+                    </dialog>
+                  </div>
+                </div>
+              </div>
+              </div>
+              <p class="vv-credit">The original workshop interface was based on <a href="https://www.untitledui.com/changelog" target="_blank" rel="noopener">Untitled UI 2.7</a> by Jordan Hughes.</p>
+            </section>
+            <div class="consent-journey-row">
+              <section class="consent-journey-copy" aria-labelledby="validate-looking-back">
+                <h4 id="validate-looking-back">Looking back</h4>
+                <p>The first version placed too much on one screen. I carried the idea into AI Workshop and explored a simpler structure.</p>
+                <p>We had not considered bias in the model or in the way we wrote the virtual profiles carefully enough. Looking back, I do not think bringing real participants in at the end would solve that.</p>
+                <p>A simulation can shape the questions, narrow who is invited and make its assumptions harder to see. I would not begin research this way now. I would involve real Voice<sup class="registered-mark">®</sup> members from the start.</p>
+              </section>
+              <section class="vv-sketch consent-journey-copy" aria-labelledby="validate-sketch-title">
+                <h4 id="validate-sketch-title">Early workshop sketches</h4>
+                <figure>
+                  <a href="assets/validate/workshop-sketch.jpg" target="_blank" rel="noopener" aria-label="Open the workshop sketches in a new tab"><img src="assets/validate/workshop-sketch.jpg" width="2400" height="1799" loading="lazy" decoding="async" alt="Paper sketches and sticky notes mapping the virtual workshop from participant setup to follow-up with real Voice members."></a>
+                  <figcaption>The final step in the sketch was to take the questions to Voice® members.</figcaption>
+                </figure>
+              </section>
+            </div>
+          </div>
+        </article>
+        <article class="project case-study" id="ai-workshop" aria-labelledby="ai-workshop-title" tabindex="-1">
+          <h3 id="ai-workshop-title">AI Workshop</h3>
+          <div class="consent-journey">
+            <div class="consent-journey-row">
+              <section class="consent-journey-copy" aria-labelledby="ai-workshop-overview">
+                <h4 id="ai-workshop-overview">From one workspace to separate views</h4>
+                <p>AI Workshop grew out of <a href="#validate-with-voice">Validate with Voice<sup class="registered-mark">®</sup></a>. After several versions, I separated the summary, tasks, participants, responses and outputs into their own views. This made the workshop easier to follow while keeping the shared setup controls close at hand.</p>
+                <p>We imagined a team setting up a workshop, then leaving the simulation to run for several hours. It would build fictional participant backstories, run activities through a virtual facilitator and collect responses. Later passes could challenge a question, ask a follow-up or review the outputs.</p>
+                <p>We also explored a hybrid version. Real and virtual participants would answer the same questions from the start, so the team could compare their responses and see what the model missed. This was an attempt to make bias more visible, not to treat the simulation as a substitute for people.</p>
+              </section>
+              <section class="consent-journey-copy" aria-labelledby="ai-workshop-design">
+                <h4 id="ai-workshop-design">Designing for a long run</h4>
+                <p>I designed this version from scratch alongside my main product work, using spare time to explore the smaller interactions.</p>
+                <p>Each coloured bar tracked one participant completing one activity. The workshop waited for everyone to finish before moving on. I repeated the bars in the header so someone returning after an hour could see the whole group’s progress at a glance.</p>
+              </section>
+            </div>
+            <section class="workshop-demo" data-workshop-demo aria-labelledby="ai-workshop-prototype" hidden>
+              <header class="aw-intro consent-journey-copy">
+                <h4 id="ai-workshop-prototype">Try the virtual workshop</h4>
+                <p>Run the fictional Nutriverse workshop and follow the coloured bars as both groups complete the same activities. In Interrogations, read prepared answers, leave feedback and ask follow-up questions.</p>
+              </header>
+              <p class="aw-mobile-note" data-aw-mobile-note hidden>This prototype was designed for desktop. The full layout is scaled to fit this screen.</p>
+              <div class="aw-preview" data-aw-preview>
+                <div class="aw-frame" data-aw-frame data-theme="dark">
+                  <header class="aw-topbar">
+                    <div class="aw-toolbar">
+                      <p class="aw-platform-name">Ageing Intelligence<sup class="registered-mark">®</sup></p>
+                      <div class="aw-tools" data-aw-tools>
+                        <button type="button" class="aw-button" data-aw-tools-toggle aria-expanded="false" aria-controls="aw-platform-views">Tools</button>
+                        <div class="aw-platform-views" id="aw-platform-views" data-aw-platform-views role="group" aria-label="Other platform views, shown for context" hidden>
+                          <span class="aw-platform-views-before"><span>Summary</span><span>Translation</span></span>
+                          <span class="aw-platform-views-after">Outputs</span>
+                        </div>
+                      </div>
+                      <div class="aw-toolbar-controls">
+                        <span class="aw-team" aria-label="Example collaboration with three team members"><span aria-hidden="true">AM</span><span aria-hidden="true">SC</span><span aria-hidden="true">JT</span><small aria-hidden="true">3 members</small></span>
+                        <button type="button" class="aw-button aw-theme-toggle" data-aw-theme-toggle aria-label="Switch to light mode" title="Switch to light mode">
+                          <svg class="aw-theme-icon" data-aw-theme-icon="light" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/>
+                          </svg>
+                          <svg class="aw-theme-icon" data-aw-theme-icon="dark" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true" hidden>
+                            <path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/>
+                          </svg>
+                        </button>
+                        <button type="button" class="aw-button aw-run" data-aw-run aria-haspopup="dialog">Run simulation</button>
+                      </div>
+                    </div>
+                    <div class="aw-dashboard-nav">
+                      <div class="aw-workshop-nav">
+                      <p class="aw-brand">Virtual workshop</p>
+                      <div class="aw-tabs" role="tablist" aria-label="Workshop views">
+                        <button type="button" role="tab" id="aw-tab-summary" aria-controls="aw-panel-summary" aria-selected="true" data-aw-tab="summary">Summary</button>
+                        <button type="button" role="tab" id="aw-tab-tasks" aria-controls="aw-panel-tasks" aria-selected="false" tabindex="-1" data-aw-tab="tasks">Tasks</button>
+                        <button type="button" role="tab" id="aw-tab-participants" aria-controls="aw-panel-participants" aria-selected="false" tabindex="-1" data-aw-tab="participants">Participants</button>
+                        <button type="button" role="tab" id="aw-tab-interrogations" aria-controls="aw-panel-interrogations" aria-selected="false" tabindex="-1" data-aw-tab="interrogations">Interrogations</button>
+                         <button type="button" role="tab" id="aw-tab-outputs" aria-controls="aw-panel-outputs" aria-selected="false" tabindex="-1" data-aw-tab="outputs">Outputs</button>
+                      </div>
+                      </div>
+                      <div class="aw-monitor">
+                        <progress class="aw-progress" value="0" max="100" aria-label="Simulation progress" data-aw-progress></progress>
+                        <div class="aw-mosaics">
+                          <div class="aw-mosaic-group"><div class="aw-mosaic" data-aw-virtual-mosaic aria-hidden="true"></div><small>Virtual participants</small></div>
+                          <div class="aw-mosaic-group"><div class="aw-mosaic" data-aw-human-mosaic aria-hidden="true"></div><small>Human participants</small></div>
+                        </div>
+                        <p class="aw-status" data-aw-status role="status">Ready to run</p>
+                      </div>
+                    </div>
+                  </header>
+                  <div class="aw-viewport">
+                    <section class="aw-panel aw-summary" id="aw-panel-summary" role="tabpanel" aria-labelledby="aw-tab-summary" tabindex="0" data-aw-panel="summary">
+                      <div class="aw-summary-copy">
+                        <div>
+                          <h5 class="aw-headline">Nutriverse: Exploring the Future of Food &amp; Drink for Longevity</h5>
+                          <p class="aw-subtitle">A virtual workshop on innovation and consumer adoption</p>
+                        </div>
+                        <p class="aw-description">Nutriverse explores how people choose food and drink marketed around healthy ageing. The workshop looks at what makes a product easier to understand, what might get in the way of trying it, and which questions are worth investigating further.</p>
+                      </div>
+                      <dl class="aw-metrics">
+                        <div><dt>Workshop created</dt><dd><time datetime="2024-03-14">14 Mar 2024</time></dd></div>
+                        <div><dt>Virtual participants</dt><dd data-aw-virtual-count>6</dd></div>
+                        <div><dt>Human participants</dt><dd data-aw-human-count>3</dd></div>
+                        <div><dt>Current phase</dt><dd data-aw-phase>Ready to run</dd></div>
+                        <div><dt>Activities completed</dt><dd data-aw-completed>0/5</dd></div>
+                        <div><dt>Replay time left</dt><dd data-aw-estimate></dd></div>
+                      </dl>
+                      <div class="aw-cover" role="img" aria-label="Glasses of colourful drinks on an iridescent surface from the original Nutriverse design"></div>
+                    </section>
+                    <section class="aw-panel aw-tasks" id="aw-panel-tasks" role="tabpanel" aria-labelledby="aw-tab-tasks" tabindex="0" data-aw-panel="tasks" hidden>
+                      <header class="aw-section-bar">
+                        <div>
+                          <h5>Workshop tasks</h5>
+                          <p class="aw-task-note">Try editing the plan. The simulation uses the five prepared activities.</p>
+                        </div>
+                        <div class="aw-task-actions">
+                          <p class="aw-task-limit" data-aw-activity-limit role="status"></p>
+                          <button class="aw-button" type="button" data-aw-add-activity>+ Add activity</button>
+                        </div>
+                      </header>
+                      <div class="aw-activity-list" data-aw-task-list></div>
+                    </section>
+                    <section class="aw-panel aw-participants" id="aw-panel-participants" role="tabpanel" aria-labelledby="aw-tab-participants" tabindex="0" data-aw-panel="participants" hidden>
+                      <div data-aw-content></div>
+                    </section>
+                    <section class="aw-panel aw-interrogations" id="aw-panel-interrogations" role="tabpanel" aria-labelledby="aw-tab-interrogations" tabindex="0" data-aw-panel="interrogations" hidden>
+                      <div class="aw-notebook" data-aw-content>
+                        <aside class="aw-notebook-sidebar" aria-label="Workshop participants" data-aw-notebook-roster></aside>
+                        <section class="aw-notebook-page" aria-label="Workshop answers" data-aw-notebook-page></section>
+                        <aside class="aw-notebook-lens" aria-labelledby="aw-lens-title">
+                          <header class="aw-lens-heading">
+                            <h5 id="aw-lens-title">Follow-up questions</h5>
+                            <p data-aw-lens-context></p>
+                          </header>
+                          <div class="aw-lens-thread" data-aw-lens-thread role="log" aria-label="Follow-up thread"></div>
+                          <form class="aw-lens-form" data-aw-lens-form>
+                            <label for="aw-lens-question">Ask Lens a question</label>
+                            <textarea id="aw-lens-question" data-aw-lens-input rows="3" maxlength="480" required></textarea>
+                            <button class="aw-button" type="submit">Ask</button>
+                          </form>
+                        </aside>
+                      </div>
+                    </section>
+                    <section class="aw-panel aw-outputs" id="aw-panel-outputs" role="tabpanel" aria-labelledby="aw-tab-outputs" tabindex="0" data-aw-panel="outputs" hidden>
+                      <h5>Outputs</h5>
+                      <p>Outputs was part of the original workshop. Its design became a foundation for later work on the Ageing Intelligence<sup class="registered-mark">®</sup> platform, so I’m keeping that screen private.</p>
+                      <p>The other workshop screens in this demo are early concepts we set aside.</p>
+                    </section>
+                  </div>
+                </div>
+                <div class="aw-run-overlay" data-aw-run-overlay hidden>
+                  <div class="aw-run-overlay-view">
+                    <dialog class="aw-run-dialog" aria-labelledby="aw-run-title" data-aw-run-dialog>
+                      <h5 id="aw-run-title">Simulation checklist</h5>
+                      <p>You can return to the workshop while the simulation runs.</p>
+                      <ol class="aw-run-checklist" data-aw-run-checklist></ol>
+                      <p class="aw-run-status" data-aw-run-status role="status"></p>
+                      <form method="dialog">
+                        <button class="aw-button" autofocus>Back to workshop</button>
+                      </form>
+                    </dialog>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section class="consent-journey-row aw-platform-outcome" aria-labelledby="aw-platform-outcome-title">
+              <div class="consent-journey-copy">
+                <h4 id="aw-platform-outcome-title">Returning to the Ageing Intelligence<sup class="registered-mark">®</sup> platform</h4>
+                <p>Parts of the virtual workshop later returned to the main Ageing Intelligence<sup class="registered-mark">®</sup> platform. The backend and data pipeline I had been working on were connected to a chat interface for setting up and continuing a workshop.</p>
+              </div>
+              <figure>
+                <div class="consent-screenshot-frame">
+                  <img src="assets/workshop/platform-chat-redacted.png" width="1550" height="1015" loading="lazy" decoding="async" alt="In the right-hand chat, Ageing Intelligence offers to continue a workshop draft or start a new one.">
+                </div>
+                <button class="consent-screenshot-action consent-screenshot-expand" type="button" data-expand-consent-screenshot aria-haspopup="dialog" aria-controls="workshop-platform-screenshot-dialog" hidden>Expand screenshot</button>
+                <figcaption id="workshop-platform-screenshot-caption">The platform’s three proprietary panels are blurred; only the workshop chat remains visible.</figcaption>
+              </figure>
+              <section class="aw-chat-study" aria-labelledby="aw-chat-design-title" data-aw-chat-study hidden>
+                <div class="consent-journey-copy">
+                  <h4 id="aw-chat-design-title">The message box as a light indicator</h4>
+                  <p>I treated the message box as a small light indicator, like an LED strip behind frosted glass. It keeps a simple lilac tint by default. A soft scan appears while the model is thinking, more colours join if the wait continues, and the light turns green when the workshop is ready.</p>
+                  <p>As you type, the paper-plane send button pulls away from the lower corner like a drop separating from the same piece of glass. The matching radii and curved recess keep the shapes visually connected. The cross in the upper corner folds the message box away and keeps your draft.</p>
+                  <p>The interaction was inspired by the original Microsoft Surface tabletop and Microsoft Courier. Looking back, it also resembles Apple’s Liquid Glass, introduced in 2025.</p>
+                </div>
+                <div class="aw-chat" data-aw-chat data-aw-chat-state="ready">
+                  <header class="aw-chat-header">
+                    <div>
+                      <h6>Workshop setup</h6>
+                      <p>Scripted example</p>
+                    </div>
+                    <button class="aw-chat-reset" type="button" data-aw-chat-reset>Restart</button>
+                  </header>
+                  <details class="aw-chat-history" data-aw-chat-history hidden>
+                    <summary>Earlier messages</summary>
+                    <ol class="aw-chat-history-list" data-aw-chat-history-list></ol>
+                  </details>
+                  <ol class="aw-chat-log" aria-label="Current conversation" aria-live="polite" aria-relevant="additions" data-aw-chat-log></ol>
+                  <form class="aw-chat-form" data-aw-chat-form>
+                    <div class="aw-chat-suggestions" role="group" aria-label="Suggested replies" data-aw-chat-suggestions></div>
+                    <div class="aw-chat-composer" data-aw-chat-composer>
+                      <span class="aw-chat-glass-layer" aria-hidden="true">
+                        <svg class="aw-chat-filter-defs" width="0" height="0" focusable="false">
+                          <filter id="aw-chat-glass-rim" color-interpolation-filters="sRGB">
+                            <feGaussianBlur in="SourceAlpha" stdDeviation="2.7" result="softAlpha" />
+                            <feComposite in="SourceAlpha" in2="softAlpha" operator="out" result="innerRim" />
+                            <feFlood flood-color="currentColor" flood-opacity=".65" result="rimColor" />
+                            <feComposite in="rimColor" in2="innerRim" operator="in" result="litRim" />
+                            <feComposite in="litRim" in2="SourceGraphic" operator="atop" />
+                          </filter>
+                        </svg>
+                        <span class="aw-chat-glass"></span>
+                      </span>
+                      <div class="aw-chat-compose-fields" id="aw-chat-compose-fields" data-aw-chat-fields>
+                        <label class="aw-chat-label" for="aw-chat-message" data-aw-chat-label>Workshop goal</label>
+                        <textarea id="aw-chat-message" rows="2" maxlength="320" required data-aw-chat-input></textarea>
+                        <div class="aw-chat-composer-footer">
+                          <p class="aw-chat-status" role="status" data-aw-chat-status>Ready</p>
+                          <button class="aw-chat-send" type="submit" aria-label="Send message" data-aw-chat-send disabled>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M22 2 11 13m11-11-7 20-4-9-9-4 20-7Z"/>
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                      <button class="aw-chat-composer-toggle" type="button" aria-label="Collapse message box" aria-expanded="true" aria-controls="aw-chat-compose-fields" data-aw-chat-composer-toggle>
+                        <span class="aw-chat-reply-label">Reply...</span>
+                        <span class="aw-chat-composer-icon" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                            <path d="m4 4 8 8m0-8-8 8"/>
+                          </svg>
+                        </span>
+                      </button>
+                    </div>
+                    <button class="aw-chat-next" type="button" data-aw-chat-next hidden>Proceed to participants</button>
+                  </form>
+                </div>
+              </section>
+              <section class="aw-survey-study consent-journey-copy" id="ai-survey" aria-labelledby="aw-survey-title">
+                <h4 id="aw-survey-title">AI Survey</h4>
+                <p>AI Survey grew from the virtual-participant tools we had already created for AI Workshop. I adapted that foundation into a survey experience that leaned more towards human participants and a more human-centred approach, with a visual language inspired by Microsoft Zune.</p>
+                <p>I see it as an attempt to materialise some of the concerns I had about AI Workshop by restoring more emphasis to human participation, although it still did not go far enough. Working across NICA’s AI platform taught me a great deal, and those lessons shaped the reflection that follows.</p>
+                <div class="as-app" data-ai-survey hidden aria-label="AI Survey prototype">
+                  <div class="as-rail" aria-hidden="true">
+                    <span class="as-brand"><img src="assets/survey/brand.svg" alt=""></span>
+                    <div class="as-rail-group">
+                      <span class="as-rail-active"><img src="assets/survey/dashboard.svg" alt=""></span>
+                      <span><img src="assets/survey/signals.svg" alt=""></span>
+                      <span><img src="assets/survey/trends.svg" alt=""></span>
+                      <span><img src="assets/survey/chat.svg" alt=""></span>
+                      <span><img src="assets/survey/people.svg" alt=""></span>
+                      <span class="as-rail-divide"><img src="assets/survey/collections.svg" alt=""></span>
+                    </div>
+                    <div class="as-rail-group as-rail-bottom">
+                      <span><img src="assets/survey/transition.svg" alt=""></span>
+                      <span><img src="assets/survey/settings.svg" alt=""></span>
+                      <span><img src="assets/survey/help.svg" alt=""></span>
+                      <span class="as-rail-profile"><img src="assets/survey/profile.png" alt=""><img src="assets/survey/profile-logo.png" alt=""></span>
+                    </div>
+                  </div>
+                  <div class="as-screen">
+                    <header class="as-header">
+                      <button class="as-back" type="button" data-as-action="back" aria-label="Previous screen" hidden><img src="assets/survey/back.svg" alt=""></button>
+                      <span class="as-step" data-as-step></span>
+                      <h5 class="as-title" tabindex="-1" data-as-title></h5>
+                    </header>
+                    <div class="as-layout" data-as-layout>
+                      <div class="as-scroll" data-as-scroll tabindex="0" role="region" aria-label="Survey step content">
+                        <div class="as-compact-checklist" data-as-compact-checklist></div>
+                        <div class="as-content" data-as-content></div>
+                      </div>
+                      <aside class="as-side" data-as-side aria-label="Survey checklist and actions"></aside>
+                    </div>
+                    <p class="as-visually-hidden" data-as-announce role="status"></p>
+                  </div>
+                </div>
+                <footer class="as-footer" data-as-footer hidden>
+                  <span>Interactive demo · Sample responses</span>
+                  <button class="as-button as-button--quiet" type="button" data-as-action="reset">Restart demo</button>
+                </footer>
+              </section>
+              <section class="aw-workshop-reflection consent-journey-copy" aria-labelledby="aw-workshop-reflection-title">
+                <h4 id="aw-workshop-reflection-title">What I took from this work</h4>
+                <div class="aw-workshop-reflection-body">
+                  <div>
+                    <p>Many of these microinteractions were never built. I understand the practical reasons much better now, but designing them was some of the work I enjoyed most. On a large engineering project, there are limits to what a designer can change. Small interactions became one place where I could still add care: a clear status, a useful transition or a moment that made an otherwise routine system feel a little more human.</p>
+                    <p>That work also made me more cautious about AI-generated insight. A model may help a team explore a question, but I do not think it should replace an opportunity for a real Voice<sup class="registered-mark">®</sup> member to contribute, especially when the biases shaping its output are difficult to see or challenge. Voice<sup class="registered-mark">®</sup> mattered because people could shape the work directly, not simply because their experiences could be turned into an output.</p>
+                  </div>
+                  <div>
+                    <p>I understood NICA’s business reasons for exploring this direction, and I approached the brief professionally throughout. I can value the craft in these interactions while still believing that research direction and strategic insight should begin with people.</p>
+                    <p>That tension was also one reason I moved to the IoCT team. I wanted to work more directly with small and medium-sized enterprises, charities and third-sector organisations, and to explore how people and AI tools could contribute to change together, one small step at a time.</p>
+                  </div>
+                </div>
+              </section>
+            </section>
+          </div>
+          <dialog class="consent-screenshot-dialog" id="workshop-platform-screenshot-dialog" aria-labelledby="workshop-platform-screenshot-title" aria-describedby="workshop-platform-screenshot-caption">
+            <header class="consent-screenshot-toolbar">
+              <h4 id="workshop-platform-screenshot-title">Ageing Intelligence<sup class="registered-mark">®</sup> workshop chat</h4>
+              <div>
+                <button class="consent-screenshot-action" type="button" data-consent-screenshot-zoom>Zoom in</button>
+                <form method="dialog"><button class="consent-screenshot-action" autofocus>Close</button></form>
+              </div>
+            </header>
+            <div class="consent-screenshot-viewport" role="region" aria-label="Screenshot preview" tabindex="0">
+              <img src="assets/workshop/platform-chat-redacted.png" width="1550" height="1015" alt="In the right-hand chat, Ageing Intelligence offers to continue a workshop draft or start a new one." loading="lazy" decoding="async">
+            </div>
+          </dialog>
+        </article>
+        <article class="project case-study" id="ai-podcast-app" aria-labelledby="ai-podcast-app-title" tabindex="-1">
+          <h3 id="ai-podcast-app-title">AI Podcast App</h3>
+          <p class="project-copy">This is the last piece of design work from my time on the Ageing Intelligence<sup class="registered-mark">®</sup> platform that I can share publicly. I continued working on other designs before moving to the Internet of Caring Things (IoCT) team, but those were developed further and are not included in this portfolio.</p>
+          <section class="podcast-demo" data-podcast-demo aria-label="Longevity Lens prototype" hidden>
+            <div class="podcast-phone">
+              <div class="podcast-screen">
+                <header class="podcast-brand">
+                  <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" fill="currentColor">
+                    <path d="M4 2l3 5v17a4 4 0 0 0 4 4h13l2 3H11a7 7 0 0 1-7-7zM10 10l3 5v8h8l2 3H13a3 3 0 0 1-3-3z"/>
+                  </svg>
+                  <span>Longevity Lens</span>
+                </header>
+                <div class="podcast-categories" role="group" aria-label="Episode categories">
+                  <button type="button" data-podcast-category="stocks" aria-pressed="true">Stocks</button>
+                  <button type="button" data-podcast-category="innovations" aria-pressed="false">Innovations</button>
+                </div>
+                <div class="podcast-deck" data-podcast-deck tabindex="0" role="group" aria-label="Episode card. Use the left and right arrow keys to browse.">
+                  <div class="podcast-card-lane" data-podcast-lane>
+                    <div class="podcast-card podcast-card-peek" data-podcast-peek="previous" aria-hidden="true" hidden></div>
+                    <article class="podcast-card" data-podcast-card>
+                      <img class="podcast-art" data-podcast-art alt="" width="600" height="400" draggable="false" hidden>
+                      <div class="podcast-card-copy">
+                        <p class="podcast-source" data-podcast-source></p>
+                        <h5 data-podcast-title aria-live="polite"></h5>
+                        <p class="podcast-company" data-podcast-company hidden></p>
+                        <p class="podcast-summary" data-podcast-summary></p>
+                      </div>
+                    </article>
+                    <div class="podcast-card podcast-card-peek" data-podcast-peek="next" aria-hidden="true" hidden></div>
+                  </div>
+                </div>
+                <div class="podcast-browse" role="group" aria-label="Browse episodes">
+                  <button type="button" data-podcast-action="previous" aria-label="Previous episode">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+                  </button>
+                  <button type="button" data-podcast-action="next" aria-label="Next episode">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+                  </button>
+                </div>
+                <div class="podcast-autoplay">
+                  <div>
+                    <h5 id="podcast-autoplay-label">Autoplay</h5>
+                    <p id="podcast-autoplay-description">Play the next episode automatically.</p>
+                  </div>
+                  <button class="podcast-switch" type="button" data-podcast-action="autoplay" role="switch" aria-checked="false" aria-labelledby="podcast-autoplay-label" aria-describedby="podcast-autoplay-description"><span></span></button>
+                </div>
+                <div class="podcast-timeline">
+                  <input class="podcast-progress" data-podcast-progress type="range" min="0" max="1" step="0.1" value="0" aria-label="Playback position" disabled>
+                  <p data-podcast-time>0:00 / —</p>
+                </div>
+                <div class="podcast-controls" role="group" aria-label="Playback controls">
+                  <button type="button" data-podcast-action="rewind" aria-label="Rewind 30 seconds" disabled>
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14 3 9 8l5 4M10 8.2a11 11 0 1 1-4.8 6.5"/><text x="16" y="21.5" text-anchor="middle" fill="currentColor" stroke="none" font-family="system-ui, sans-serif" font-size="10" font-weight="750">30</text></svg>
+                  </button>
+                  <button type="button" data-podcast-action="play" aria-label="Play episode">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path data-podcast-play-icon d="M8 5l12 7-12 7z" fill="currentColor" stroke="none"/>
+                      <path data-podcast-pause-icon d="M9 6v12m6-12v12" hidden/>
+                    </svg>
+                  </button>
+                  <button type="button" data-podcast-action="favourite" aria-label="Favourite episode" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.3.9-4.55 4.43 1.07 6.27-5.62-2.97-5.62 2.97 1.07-6.27L2.9 9.6l6.3-.9z"/></svg>
+                  </button>
+                  <button type="button" data-podcast-action="skip" aria-label="Skip episode">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6l10 6-10 6zM19 6v12"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <p class="podcast-status" data-podcast-status role="status"></p>
+            <p class="podcast-caption">Swipe or use the arrows to browse. Press play to hear a short narrated sample. The stories are fictional.</p>
+            <p class="podcast-credit consent-fine-print">The AI Podcast App interface is based on the <a href="https://www.figma.com/community/file/811614405260558604/neumorphism-ui-kit">Neumorphism UI Kit</a> by <a href="https://www.figma.com/@lichin">Lichin</a>. Longevity Lens is a NICA asset.</p>
+            <audio data-podcast-audio preload="metadata"></audio>
+          </section>
+          <noscript><p>The Longevity Lens prototype requires JavaScript.</p></noscript>
+          <div class="consent-journey">
+            <div class="consent-journey-row">
+              <section class="consent-journey-copy" aria-labelledby="podcast-overview">
+                <h4 id="podcast-overview">A portable way to browse the Longevity Index</h4>
+                <p>The AI Podcast App explored a way to listen on the go. It turned news about sustainable innovations and companies from the Longevity Index into three-minute audio briefings with a generated voice. Stories could be selected by AI or by NICA’s longevity editorial team.</p>
+              </section>
+              <section class="consent-journey-copy" aria-labelledby="podcast-design-intent">
+                <h4 id="podcast-design-intent">One story at a time</h4>
+                <p>Each story appears on its own card, so listeners can scan the news and swipe to the next item. Rewind, skip and favourite stay close to the main play control. With autoplay on, the next briefing starts without another tap.</p>
+              </section>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <div class="site-footer-top">
+      <p class="site-footer-copyright">© Kai Atlas Reid 2023–<span data-copyright-year>2026</span></p>
+      <a class="site-footer-home" href="https://atlasreid.com/">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M19 12H5m6-6-6 6 6 6"/>
+        </svg>
+        Back to AtlasReid.com
+      </a>
+    </div>
+    <section class="site-footer-credits" aria-labelledby="site-footer-credits-title">
+      <h2 id="site-footer-credits-title">Credits and trademarks</h2>
+      <p>Third-party designs, screenshots, images, names, logos and trademarks remain with their respective rights holders.</p>
+      <p>Voice<sup class="registered-mark">®</sup> and Ageing Intelligence<sup class="registered-mark">®</sup> are NICA brands. The NICA and Voice<sup class="registered-mark">®</sup> logos and Longevity Lens are NICA assets. The Adobe Sign name and logo are Adobe trademarks.</p>
+      <p>The prototypes draw on <a href="https://www.untitledui.com/changelog">Untitled UI 2.7</a> by Jordan Hughes and the <a href="https://www.figma.com/community/file/811614405260558604/neumorphism-ui-kit">Neumorphism UI Kit</a> by <a href="https://www.figma.com/@lichin">Lichin</a>. Microsoft Surface, Courier, Zune and Apple’s Liquid Glass are cited as design references. The kiosk demo references Macquarie University’s public Privacy Policy.</p>
+      <p><a href="assets/consent/fonts/inter-OFL.txt">Inter</a>, <a href="assets/consent/fonts/ibm-plex-sans-OFL.txt">IBM Plex Sans</a> and <a href="assets/consent/fonts/ibm-plex-mono-OFL.txt">IBM Plex Mono</a> are used under the SIL Open Font License 1.1.</p>
+    </section>
+  </footer>
+</body>
+</html>

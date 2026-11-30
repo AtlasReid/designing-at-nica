@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="67" height="67" viewBox="0 0 67 67" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="check-square">
+<path id="Icon" d="M25.125 30.7083L33.5 39.0833L61.4167 11.1667M58.625 33.5V53.0417C58.625 54.5225 58.0368 55.9426 56.9897 56.9897C55.9426 58.0368 54.5225 58.625 53.0417 58.625H13.9583C12.4775 58.625 11.0574 58.0368 10.0103 56.9897C8.96324 55.9426 8.375 54.5225 8.375 53.0417V13.9583C8.375 12.4775 8.96324 11.0574 10.0103 10.0103C11.0574 8.96324 12.4775 8.375 13.9583 8.375H44.6667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint0_linear_0_44)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_44" x1="60.8054" y1="11.1486" x2="6.89123" y2="13.2759" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4BC1CE"/>
+<stop offset="0.895" stop-color="#FF9900"/>
+</linearGradient>
+</defs>
+</svg>
